@@ -1,0 +1,31 @@
+name: filrouge_v2
+
+services:
+  db:
+    image: postgres:16
+    container_name: fr_postgres_v2
+    environment:
+      POSTGRES_DB: fil_rouge_v2
+      POSTGRES_USER: zineb
+      POSTGRES_PASSWORD: zineb_pwd
+    ports:
+      - "5433:5432"
+    volumes:
+      - fr_pgdata_v2:/var/lib/postgresql/data
+    healthcheck:
+      test: [ "CMD-SHELL", "pg_isready -U zineb -d fil_rouge_v2" ]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+  adminer:
+    image: adminer:4
+    container_name: fr_adminer_v2
+    ports:
+      - "8081:8080"
+    depends_on:
+      db:
+        condition: service_healthy
+
+volumes:
+  fr_pgdata_v2:

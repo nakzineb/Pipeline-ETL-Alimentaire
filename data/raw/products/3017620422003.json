@@ -1,0 +1,21 @@
+{
+  "code_barres": "3017620422003",
+  "nom": "Nutella",
+  "nom_generique": "Pâte à tartiner aux noisettes et au cacao",
+  "marque": "Nutella,Ferrero",
+  "brands_tags": "ferrero,nutella",
+  "image": "https://images.openfoodfacts.org/images/products/301/762/042/2003/front_en.633.400.jpg",
+  "score_nutritionnel": "e",
+  "poids_unite": "400 g",
+  "emballage": "Plastic,fr:Pot en verre",
+  "categories": "en:other",
+  "pays_origine": "",
+  "fabricant": "",
+  "pays_commercialisation": "en:belgium,en:france,en:germany,en:india,en:italy,en:luxembourg,en:morocco,en:netherlands,en:philippines,en:poland,en:romania,en:spain,en:switzerland,en:turkey,en:united-kingdom,en:united-states",
+  "distributeur": "",
+  "source": "https://world.openfoodfacts.org/product/3017620422003",
+  "protides": 6.3,
+  "glucides": 57.5,
+  "lipides": 30.9,
+  "calories": 539
+}

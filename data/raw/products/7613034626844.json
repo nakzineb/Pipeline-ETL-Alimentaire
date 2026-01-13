@@ -1,0 +1,21 @@
+{
+  "code_barres": "7613034626844",
+  "nom": "Céréales Chocapic",
+  "nom_generique": "Céréales aromatisées prêtes a consommer et sources de 7 vitamines, calcium et fer.",
+  "marque": "Nestlé,Chocapic",
+  "brands_tags": "nestle,chocapic",
+  "image": "https://images.openfoodfacts.org/images/products/761/303/462/6844/front_fr.355.400.jpg",
+  "score_nutritionnel": "c",
+  "poids_unite": "430 g",
+  "emballage": "Caixa,1 film plastique à jeter,1 étui carton à recycler",
+  "categories": "en:plant-based-foods-and-beverages,en:plant-based-foods,en:breakfasts,en:cereals-and-potatoes,en:cereals-and-their-products,en:breakfast-cereals,en:chocolate-cereals,en:breakfast-cereals-fortified-with-vitamins-and-chemical-elements,en:extruded-cereals,en:breakfast-cereals-rich-in-fibre,en:chocolate-wheat-shells,en:unfilled-breakfast-chocolate-cereals-fortified-with-vitamins-and-chemical-elements",
+  "pays_origine": "France",
+  "fabricant": "France,Rumilly,Haute-Savoie,Itancourt,Aisne",
+  "pays_commercialisation": "en:france,en:french-polynesia,en:guadeloupe,en:martinique,en:morocco,en:new-caledonia,en:reunion,en:switzerland",
+  "distributeur": "Auchan,Carrefour,Magasins U,carrefour.fr,E.Leclerc,noz",
+  "source": "https://world.openfoodfacts.org/product/7613034626844",
+  "protides": 8.8,
+  "glucides": 73.6,
+  "lipides": 4.8,
+  "calories": 388
+}

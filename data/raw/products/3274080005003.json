@@ -1,0 +1,21 @@
+{
+  "code_barres": "3274080005003",
+  "nom": "Eau De Source",
+  "nom_generique": "Eau De Source",
+  "marque": "Cristaline",
+  "brands_tags": "cristaline",
+  "image": "https://images.openfoodfacts.org/images/products/327/408/000/5003/front_en.797.400.jpg",
+  "score_nutritionnel": "a",
+  "poids_unite": "1500 ml",
+  "emballage": "HdpeFilm-packet,Aluminium-can,PpFilm-wrapper,ldpe-film",
+  "categories": "en:beverages-and-beverages-preparations,en:beverages,en:waters,en:spring-waters,en:unsweetened-beverages",
+  "pays_origine": "France,Saint-Martin de Gurson",
+  "fabricant": "Saint-Martin de Gurson,France,24610",
+  "pays_commercialisation": "en:belgium,en:cote-d-ivoire,en:france,en:germany,en:guadeloupe,en:italy,en:luxembourg,en:mali,en:martinique,en:new-caledonia,en:switzerland,en:united-kingdom",
+  "distributeur": "Carrefour,Leclerc,Auchan,Intermarché,Super U,E.Leclerc",
+  "source": "https://world.openfoodfacts.org/product/3274080005003",
+  "protides": 0,
+  "glucides": 0,
+  "lipides": 0,
+  "calories": 0
+}

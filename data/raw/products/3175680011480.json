@@ -1,0 +1,21 @@
+{
+  "code_barres": "3175680011480",
+  "nom": "Sésame",
+  "nom_generique": "Biscuits au sésame",
+  "marque": "Gerblé",
+  "brands_tags": "gerble",
+  "image": "https://images.openfoodfacts.org/images/products/317/568/001/1480/front_en.221.400.jpg",
+  "score_nutritionnel": "c",
+  "poids_unite": "230g",
+  "emballage": "Cardboard,Plastic",
+  "categories": "en:snacks,en:sweet-snacks,en:biscuits-and-cakes,en:biscuits-and-crackers,en:biscuits",
+  "pays_origine": "France,Union européenne,Non Union Européenne",
+  "fabricant": "France",
+  "pays_commercialisation": "en:belgium,en:bulgaria,en:france,en:switzerland",
+  "distributeur": "E.Leclerc,Carrefour,Auchan,Monoprix,carrefour.fr,Lidl,Intermarché",
+  "source": "https://world.openfoodfacts.org/product/3175680011480",
+  "protides": 10,
+  "glucides": 64,
+  "lipides": 18,
+  "calories": 467
+}

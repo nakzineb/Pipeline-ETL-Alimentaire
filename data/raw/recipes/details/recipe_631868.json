@@ -1,0 +1,1430 @@
+{
+  "id": 631868,
+  "image": "https://img.spoonacular.com/recipes/631868-556x370.jpg",
+  "imageType": "jpg",
+  "title": "4 Ingredient Chicken Pot Pie",
+  "readyInMinutes": 45,
+  "servings": 6,
+  "sourceUrl": "https://www.foodista.com/recipe/V7VFKMB2/chicken-pot-pie-with-swanson-chicken",
+  "vegetarian": false,
+  "vegan": false,
+  "glutenFree": false,
+  "dairyFree": true,
+  "veryHealthy": false,
+  "cheap": false,
+  "veryPopular": false,
+  "sustainable": false,
+  "lowFodmap": false,
+  "weightWatcherSmartPoints": 17,
+  "gaps": "no",
+  "preparationMinutes": null,
+  "cookingMinutes": null,
+  "aggregateLikes": 24,
+  "healthScore": 39.0,
+  "creditsText": "foodista.com",
+  "license": null,
+  "sourceName": "foodista.com",
+  "pricePerServing": 440.62,
+  "extendedIngredients": [
+    {
+      "id": 18334,
+      "aisle": "Refrigerated",
+      "image": "pie-crust.jpg",
+      "consistency": "SOLID",
+      "name": "pie crust",
+      "nameClean": "pie crust",
+      "original": "1 package (15 ounces) refrigerated pie crust (2 crusts)",
+      "originalName": "package refrigerated pie crust (2 crusts)",
+      "amount": 15.0,
+      "unit": "ounces",
+      "meta": [
+        "refrigerated",
+        "(2 crusts)"
+      ],
+      "measures": {
+        "us": {
+          "amount": 15.0,
+          "unitShort": "oz",
+          "unitLong": "ounces"
+        },
+        "metric": {
+          "amount": 425.243,
+          "unitShort": "g",
+          "unitLong": "grams"
+        }
+      }
+    },
+    {
+      "id": 6999,
+      "aisle": "Canned and Jarred",
+      "image": "gravy.jpg",
+      "consistency": "SOLID",
+      "name": "campbell's chicken gravy",
+      "nameClean": "campbell's chicken gravy",
+      "original": "1 can (10 1/2 ounces) Campbell's Chicken Gravy",
+      "originalName": "can Campbell's Chicken Gravy",
+      "amount": 10.5,
+      "unit": "ounces",
+      "meta": [
+        "canned"
+      ],
+      "measures": {
+        "us": {
+          "amount": 10.5,
+          "unitShort": "oz",
+          "unitLong": "ounces"
+        },
+        "metric": {
+          "amount": 297.67,
+          "unitShort": "g",
+          "unitLong": "grams"
+        }
+      }
+    },
+    {
+      "id": 11583,
+      "aisle": "Frozen",
+      "image": "mixed-vegetables.png",
+      "consistency": "SOLID",
+      "name": "cut-up vegetables",
+      "nameClean": "cut-up vegetables",
+      "original": "3 cups cooked cut-up vegetables *",
+      "originalName": "cooked cut-up vegetables",
+      "amount": 3.0,
+      "unit": "cups",
+      "meta": [
+        "cooked"
+      ],
+      "measures": {
+        "us": {
+          "amount": 3.0,
+          "unitShort": "cups",
+          "unitLong": "cups"
+        },
+        "metric": {
+          "amount": 546.0,
+          "unitShort": "g",
+          "unitLong": "grams"
+        }
+      }
+    },
+    {
+      "id": 5062,
+      "aisle": "Meat",
+      "image": "chicken-breasts.png",
+      "consistency": "SOLID",
+      "name": "cans swanson premium chicken breast in water",
+      "nameClean": "cans swanson premium chicken breast in water",
+      "original": "2 ounces cans (4.5 each) Swanson Premium White Chunk Chicken Breast in Water, drained",
+      "originalName": "ounces cans each) Swanson Premium White Chunk Chicken Breast in Water, drained",
+      "amount": 9.0,
+      "unit": "",
+      "meta": [
+        "white",
+        "chunk",
+        "drained",
+        "canned"
+      ],
+      "measures": {
+        "us": {
+          "amount": 9.0,
+          "unitShort": "",
+          "unitLong": ""
+        },
+        "metric": {
+          "amount": 9.0,
+          "unitShort": "",
+          "unitLong": ""
+        }
+      }
+    }
+  ],
+  "nutrition": {
+    "nutrients": [
+      {
+        "name": "Calories",
+        "amount": 802.33,
+        "unit": "kcal",
+        "percentOfDailyNeeds": 40.12
+      },
+      {
+        "name": "Fat",
+        "amount": 30.25,
+        "unit": "g",
+        "percentOfDailyNeeds": 46.54
+      },
+      {
+        "name": "Saturated Fat",
+        "amount": 8.63,
+        "unit": "g",
+        "percentOfDailyNeeds": 53.97
+      },
+      {
+        "name": "Carbohydrates",
+        "amount": 49.23,
+        "unit": "g",
+        "percentOfDailyNeeds": 16.41
+      },
+      {
+        "name": "Net Carbohydrates",
+        "amount": 43.82,
+        "unit": "g",
+        "percentOfDailyNeeds": 15.93
+      },
+      {
+        "name": "Sugar",
+        "amount": 0.84,
+        "unit": "g",
+        "percentOfDailyNeeds": 0.93
+      },
+      {
+        "name": "Cholesterol",
+        "amount": 220.93,
+        "unit": "mg",
+        "percentOfDailyNeeds": 73.64
+      },
+      {
+        "name": "Sodium",
+        "amount": 944.67,
+        "unit": "mg",
+        "percentOfDailyNeeds": 41.07
+      },
+      {
+        "name": "Alcohol",
+        "amount": 0.0,
+        "unit": "g",
+        "percentOfDailyNeeds": 100.0
+      },
+      {
+        "name": "Alcohol %",
+        "amount": 0.0,
+        "unit": "%",
+        "percentOfDailyNeeds": 100.0
+      },
+      {
+        "name": "Protein",
+        "amount": 79.37,
+        "unit": "g",
+        "percentOfDailyNeeds": 158.73
+      },
+      {
+        "name": "Vitamin B3",
+        "amount": 38.41,
+        "unit": "mg",
+        "percentOfDailyNeeds": 192.05
+      },
+      {
+        "name": "Selenium",
+        "amount": 112.88,
+        "unit": "µg",
+        "percentOfDailyNeeds": 161.26
+      },
+      {
+        "name": "Vitamin B6",
+        "amount": 2.66,
+        "unit": "mg",
+        "percentOfDailyNeeds": 133.1
+      },
+      {
+        "name": "Vitamin A",
+        "amount": 4891.57,
+        "unit": "IU",
+        "percentOfDailyNeeds": 97.83
+      },
+      {
+        "name": "Phosphorus",
+        "amount": 816.62,
+        "unit": "mg",
+        "percentOfDailyNeeds": 81.66
+      },
+      {
+        "name": "Vitamin B5",
+        "amount": 5.27,
+        "unit": "mg",
+        "percentOfDailyNeeds": 52.66
+      },
+      {
+        "name": "Potassium",
+        "amount": 1515.97,
+        "unit": "mg",
+        "percentOfDailyNeeds": 43.31
+      },
+      {
+        "name": "Vitamin B1",
+        "amount": 0.52,
+        "unit": "mg",
+        "percentOfDailyNeeds": 34.86
+      },
+      {
+        "name": "Vitamin B2",
+        "amount": 0.54,
+        "unit": "mg",
+        "percentOfDailyNeeds": 31.58
+      },
+      {
+        "name": "Magnesium",
+        "amount": 120.61,
+        "unit": "mg",
+        "percentOfDailyNeeds": 30.15
+      },
+      {
+        "name": "Manganese",
+        "amount": 0.59,
+        "unit": "mg",
+        "percentOfDailyNeeds": 29.31
+      },
+      {
+        "name": "Folate",
+        "amount": 89.56,
+        "unit": "µg",
+        "percentOfDailyNeeds": 22.39
+      },
+      {
+        "name": "Iron",
+        "amount": 3.96,
+        "unit": "mg",
+        "percentOfDailyNeeds": 22.01
+      },
+      {
+        "name": "Fiber",
+        "amount": 5.41,
+        "unit": "g",
+        "percentOfDailyNeeds": 21.65
+      },
+      {
+        "name": "Zinc",
+        "amount": 2.69,
+        "unit": "mg",
+        "percentOfDailyNeeds": 17.96
+      },
+      {
+        "name": "Vitamin C",
+        "amount": 13.53,
+        "unit": "mg",
+        "percentOfDailyNeeds": 16.4
+      },
+      {
+        "name": "Copper",
+        "amount": 0.23,
+        "unit": "mg",
+        "percentOfDailyNeeds": 11.47
+      },
+      {
+        "name": "Vitamin B12",
+        "amount": 0.68,
+        "unit": "µg",
+        "percentOfDailyNeeds": 11.3
+      },
+      {
+        "name": "Vitamin E",
+        "amount": 0.97,
+        "unit": "mg",
+        "percentOfDailyNeeds": 6.47
+      },
+      {
+        "name": "Vitamin K",
+        "amount": 5.85,
+        "unit": "µg",
+        "percentOfDailyNeeds": 5.57
+      },
+      {
+        "name": "Calcium",
+        "amount": 53.17,
+        "unit": "mg",
+        "percentOfDailyNeeds": 5.32
+      },
+      {
+        "name": "Vitamin D",
+        "amount": 0.34,
+        "unit": "µg",
+        "percentOfDailyNeeds": 2.26
+      }
+    ],
+    "properties": [
+      {
+        "name": "Glycemic Index",
+        "amount": 7.5,
+        "unit": ""
+      },
+      {
+        "name": "Glycemic Load",
+        "amount": 3.87,
+        "unit": ""
+      },
+      {
+        "name": "Inflammation Score",
+        "amount": -10.0,
+        "unit": ""
+      },
+      {
+        "name": "Nutrition Score",
+        "amount": 36.70260890670445,
+        "unit": "%"
+      }
+    ],
+    "flavonoids": [
+      {
+        "name": "Cyanidin",
+        "amount": 0.0,
+        "unit": ""
+      },
+      {
+        "name": "Petunidin",
+        "amount": 0.0,
+        "unit": ""
+      },
+      {
+        "name": "Delphinidin",
+        "amount": 0.0,
+        "unit": ""
+      },
+      {
+        "name": "Malvidin",
+        "amount": 0.0,
+        "unit": ""
+      },
+      {
+        "name": "Pelargonidin",
+        "amount": 0.0,
+        "unit": ""
+      },
+      {
+        "name": "Peonidin",
+        "amount": 0.0,
+        "unit": ""
+      },
+      {
+        "name": "Catechin",
+        "amount": 0.0,
+        "unit": ""
+      },
+      {
+        "name": "Epigallocatechin",
+        "amount": 0.0,
+        "unit": ""
+      },
+      {
+        "name": "Epicatechin",
+        "amount": 0.0,
+        "unit": ""
+      },
+      {
+        "name": "Epicatechin 3-gallate",
+        "amount": 0.0,
+        "unit": ""
+      },
+      {
+        "name": "Epigallocatechin 3-gallate",
+        "amount": 0.0,
+        "unit": ""
+      },
+      {
+        "name": "Theaflavin",
+        "amount": 0.0,
+        "unit": ""
+      },
+      {
+        "name": "Thearubigins",
+        "amount": 0.0,
+        "unit": ""
+      },
+      {
+        "name": "Eriodictyol",
+        "amount": 0.0,
+        "unit": ""
+      },
+      {
+        "name": "Hesperetin",
+        "amount": 0.0,
+        "unit": ""
+      },
+      {
+        "name": "Naringenin",
+        "amount": 0.0,
+        "unit": ""
+      },
+      {
+        "name": "Apigenin",
+        "amount": 0.0,
+        "unit": ""
+      },
+      {
+        "name": "Luteolin",
+        "amount": 0.0,
+        "unit": ""
+      },
+      {
+        "name": "Isorhamnetin",
+        "amount": 0.0,
+        "unit": ""
+      },
+      {
+        "name": "Kaempferol",
+        "amount": 0.0,
+        "unit": ""
+      },
+      {
+        "name": "Myricetin",
+        "amount": 0.0,
+        "unit": ""
+      },
+      {
+        "name": "Quercetin",
+        "amount": 0.0,
+        "unit": ""
+      },
+      {
+        "name": "Theaflavin-3,3'-digallate",
+        "amount": 0.0,
+        "unit": ""
+      },
+      {
+        "name": "Theaflavin-3'-gallate",
+        "amount": 0.0,
+        "unit": ""
+      },
+      {
+        "name": "Theaflavin-3-gallate",
+        "amount": 0.0,
+        "unit": ""
+      },
+      {
+        "name": "Gallocatechin",
+        "amount": 0.0,
+        "unit": ""
+      }
+    ],
+    "ingredients": [
+      {
+        "id": 18334,
+        "name": "pie crust",
+        "amount": 2.5,
+        "unit": "ounces",
+        "nutrients": [
+          {
+            "name": "Vitamin B12",
+            "amount": 0.0,
+            "unit": "µg",
+            "percentOfDailyNeeds": 11.3
+          },
+          {
+            "name": "Copper",
+            "amount": 0.05,
+            "unit": "mg",
+            "percentOfDailyNeeds": 11.47
+          },
+          {
+            "name": "Zinc",
+            "amount": 0.32,
+            "unit": "mg",
+            "percentOfDailyNeeds": 17.96
+          },
+          {
+            "name": "Folate",
+            "amount": 49.61,
+            "unit": "µg",
+            "percentOfDailyNeeds": 22.39
+          },
+          {
+            "name": "Phosphorus",
+            "amount": 51.03,
+            "unit": "mg",
+            "percentOfDailyNeeds": 81.66
+          },
+          {
+            "name": "Iron",
+            "amount": 1.84,
+            "unit": "mg",
+            "percentOfDailyNeeds": 22.01
+          },
+          {
+            "name": "Potassium",
+            "amount": 68.75,
+            "unit": "mg",
+            "percentOfDailyNeeds": 43.31
+          },
+          {
+            "name": "Lycopene",
+            "amount": 0.0,
+            "unit": "µg",
+            "percentOfDailyNeeds": 0.0
+          },
+          {
+            "name": "Vitamin C",
+            "amount": 0.0,
+            "unit": "mg",
+            "percentOfDailyNeeds": 16.4
+          },
+          {
+            "name": "Vitamin A",
+            "amount": 0.71,
+            "unit": "IU",
+            "percentOfDailyNeeds": 97.83
+          },
+          {
+            "name": "Vitamin B3",
+            "amount": 1.91,
+            "unit": "mg",
+            "percentOfDailyNeeds": 192.05
+          },
+          {
+            "name": "Carbohydrates",
+            "amount": 34.46,
+            "unit": "g",
+            "percentOfDailyNeeds": 16.41
+          },
+          {
+            "name": "Calcium",
+            "amount": 13.47,
+            "unit": "mg",
+            "percentOfDailyNeeds": 5.32
+          },
+          {
+            "name": "Saturated Fat",
+            "amount": 5.78,
+            "unit": "g",
+            "percentOfDailyNeeds": 53.97
+          },
+          {
+            "name": "Mono Unsaturated Fat",
+            "amount": 8.62,
+            "unit": "g",
+            "percentOfDailyNeeds": 0.0
+          },
+          {
+            "name": "Caffeine",
+            "amount": 0.0,
+            "unit": "mg",
+            "percentOfDailyNeeds": 0.0
+          },
+          {
+            "name": "Sodium",
+            "amount": 289.87,
+            "unit": "mg",
+            "percentOfDailyNeeds": 41.07
+          },
+          {
+            "name": "Alcohol",
+            "amount": 0.0,
+            "unit": "g",
+            "percentOfDailyNeeds": 100.0
+          },
+          {
+            "name": "Fat",
+            "amount": 18.48,
+            "unit": "g",
+            "percentOfDailyNeeds": 46.54
+          },
+          {
+            "name": "Magnesium",
+            "amount": 10.63,
+            "unit": "mg",
+            "percentOfDailyNeeds": 30.15
+          },
+          {
+            "name": "Net Carbohydrates",
+            "amount": 32.69,
+            "unit": "g",
+            "percentOfDailyNeeds": 15.93
+          },
+          {
+            "name": "Folic Acid",
+            "amount": 32.6,
+            "unit": "µg",
+            "percentOfDailyNeeds": 0.0
+          },
+          {
+            "name": "Vitamin B5",
+            "amount": 0.29,
+            "unit": "mg",
+            "percentOfDailyNeeds": 52.66
+          },
+          {
+            "name": "Vitamin E",
+            "amount": 0.33,
+            "unit": "mg",
+            "percentOfDailyNeeds": 6.47
+          },
+          {
+            "name": "Vitamin B1",
+            "amount": 0.19,
+            "unit": "mg",
+            "percentOfDailyNeeds": 34.86
+          },
+          {
+            "name": "Manganese",
+            "amount": 0.31,
+            "unit": "mg",
+            "percentOfDailyNeeds": 29.31
+          },
+          {
+            "name": "Vitamin K",
+            "amount": 5.17,
+            "unit": "µg",
+            "percentOfDailyNeeds": 5.57
+          },
+          {
+            "name": "Calories",
+            "amount": 323.89,
+            "unit": "kcal",
+            "percentOfDailyNeeds": 40.12
+          },
+          {
+            "name": "Fiber",
+            "amount": 1.77,
+            "unit": "g",
+            "percentOfDailyNeeds": 21.65
+          },
+          {
+            "name": "Poly Unsaturated Fat",
+            "amount": 2.25,
+            "unit": "g",
+            "percentOfDailyNeeds": 0.0
+          },
+          {
+            "name": "Protein",
+            "amount": 4.37,
+            "unit": "g",
+            "percentOfDailyNeeds": 158.73
+          },
+          {
+            "name": "Vitamin B2",
+            "amount": 0.12,
+            "unit": "mg",
+            "percentOfDailyNeeds": 31.58
+          },
+          {
+            "name": "Cholesterol",
+            "amount": 0.0,
+            "unit": "mg",
+            "percentOfDailyNeeds": 73.64
+          },
+          {
+            "name": "Selenium",
+            "amount": 4.04,
+            "unit": "µg",
+            "percentOfDailyNeeds": 161.26
+          },
+          {
+            "name": "Vitamin B6",
+            "amount": 0.04,
+            "unit": "mg",
+            "percentOfDailyNeeds": 133.1
+          }
+        ]
+      },
+      {
+        "id": 6999,
+        "name": "campbell's chicken gravy",
+        "amount": 1.75,
+        "unit": "ounces",
+        "nutrients": [
+          {
+            "name": "Sodium",
+            "amount": 218.79,
+            "unit": "mg",
+            "percentOfDailyNeeds": 41.07
+          },
+          {
+            "name": "Iron",
+            "amount": 0.0,
+            "unit": "mg",
+            "percentOfDailyNeeds": 22.01
+          },
+          {
+            "name": "Fat",
+            "amount": 2.52,
+            "unit": "g",
+            "percentOfDailyNeeds": 46.54
+          },
+          {
+            "name": "Net Carbohydrates",
+            "amount": 2.52,
+            "unit": "g",
+            "percentOfDailyNeeds": 15.93
+          },
+          {
+            "name": "Vitamin C",
+            "amount": 0.0,
+            "unit": "mg",
+            "percentOfDailyNeeds": 16.4
+          },
+          {
+            "name": "Vitamin A",
+            "amount": 168.18,
+            "unit": "IU",
+            "percentOfDailyNeeds": 97.83
+          },
+          {
+            "name": "Carbohydrates",
+            "amount": 2.52,
+            "unit": "g",
+            "percentOfDailyNeeds": 16.41
+          },
+          {
+            "name": "Calories",
+            "amount": 33.74,
+            "unit": "kcal",
+            "percentOfDailyNeeds": 40.12
+          },
+          {
+            "name": "Trans Fat",
+            "amount": 0.0,
+            "unit": "g",
+            "percentOfDailyNeeds": 406.8
+          },
+          {
+            "name": "Calcium",
+            "amount": 0.0,
+            "unit": "mg",
+            "percentOfDailyNeeds": 5.32
+          },
+          {
+            "name": "Saturated Fat",
+            "amount": 0.84,
+            "unit": "g",
+            "percentOfDailyNeeds": 53.97
+          },
+          {
+            "name": "Fiber",
+            "amount": 0.0,
+            "unit": "g",
+            "percentOfDailyNeeds": 21.65
+          },
+          {
+            "name": "Protein",
+            "amount": 0.0,
+            "unit": "g",
+            "percentOfDailyNeeds": 158.73
+          },
+          {
+            "name": "Sugar",
+            "amount": 0.84,
+            "unit": "g",
+            "percentOfDailyNeeds": 0.93
+          },
+          {
+            "name": "Cholesterol",
+            "amount": 3.97,
+            "unit": "mg",
+            "percentOfDailyNeeds": 73.64
+          }
+        ]
+      },
+      {
+        "id": 11583,
+        "name": "cut-up vegetables",
+        "amount": 0.5,
+        "unit": "cups",
+        "nutrients": [
+          {
+            "name": "Vitamin B12",
+            "amount": 0.0,
+            "unit": "µg",
+            "percentOfDailyNeeds": 11.3
+          },
+          {
+            "name": "Copper",
+            "amount": 0.08,
+            "unit": "mg",
+            "percentOfDailyNeeds": 11.47
+          },
+          {
+            "name": "Zinc",
+            "amount": 0.41,
+            "unit": "mg",
+            "percentOfDailyNeeds": 17.96
+          },
+          {
+            "name": "Folate",
+            "amount": 26.39,
+            "unit": "µg",
+            "percentOfDailyNeeds": 22.39
+          },
+          {
+            "name": "Phosphorus",
+            "amount": 53.69,
+            "unit": "mg",
+            "percentOfDailyNeeds": 81.66
+          },
+          {
+            "name": "Iron",
+            "amount": 0.86,
+            "unit": "mg",
+            "percentOfDailyNeeds": 22.01
+          },
+          {
+            "name": "Potassium",
+            "amount": 192.92,
+            "unit": "mg",
+            "percentOfDailyNeeds": 43.31
+          },
+          {
+            "name": "Vitamin C",
+            "amount": 9.46,
+            "unit": "mg",
+            "percentOfDailyNeeds": 16.4
+          },
+          {
+            "name": "Vitamin A",
+            "amount": 4620.98,
+            "unit": "IU",
+            "percentOfDailyNeeds": 97.83
+          },
+          {
+            "name": "Vitamin B3",
+            "amount": 1.14,
+            "unit": "mg",
+            "percentOfDailyNeeds": 192.05
+          },
+          {
+            "name": "Carbohydrates",
+            "amount": 12.25,
+            "unit": "g",
+            "percentOfDailyNeeds": 16.41
+          },
+          {
+            "name": "Calcium",
+            "amount": 22.75,
+            "unit": "mg",
+            "percentOfDailyNeeds": 5.32
+          },
+          {
+            "name": "Saturated Fat",
+            "amount": 0.09,
+            "unit": "g",
+            "percentOfDailyNeeds": 53.97
+          },
+          {
+            "name": "Mono Unsaturated Fat",
+            "amount": 0.03,
+            "unit": "g",
+            "percentOfDailyNeeds": 0.0
+          },
+          {
+            "name": "Sodium",
+            "amount": 42.77,
+            "unit": "mg",
+            "percentOfDailyNeeds": 41.07
+          },
+          {
+            "name": "Alcohol",
+            "amount": 0.0,
+            "unit": "g",
+            "percentOfDailyNeeds": 100.0
+          },
+          {
+            "name": "Fat",
+            "amount": 0.47,
+            "unit": "g",
+            "percentOfDailyNeeds": 46.54
+          },
+          {
+            "name": "Magnesium",
+            "amount": 21.84,
+            "unit": "mg",
+            "percentOfDailyNeeds": 30.15
+          },
+          {
+            "name": "Net Carbohydrates",
+            "amount": 8.61,
+            "unit": "g",
+            "percentOfDailyNeeds": 15.93
+          },
+          {
+            "name": "Folic Acid",
+            "amount": 0.0,
+            "unit": "µg",
+            "percentOfDailyNeeds": 0.0
+          },
+          {
+            "name": "Vitamin B5",
+            "amount": 0.15,
+            "unit": "mg",
+            "percentOfDailyNeeds": 52.66
+          },
+          {
+            "name": "Vitamin B1",
+            "amount": 0.11,
+            "unit": "mg",
+            "percentOfDailyNeeds": 34.86
+          },
+          {
+            "name": "Manganese",
+            "amount": 0.22,
+            "unit": "mg",
+            "percentOfDailyNeeds": 29.31
+          },
+          {
+            "name": "Vitamin D",
+            "amount": 0.0,
+            "unit": "µg",
+            "percentOfDailyNeeds": 2.26
+          },
+          {
+            "name": "Calories",
+            "amount": 58.24,
+            "unit": "kcal",
+            "percentOfDailyNeeds": 40.12
+          },
+          {
+            "name": "Fiber",
+            "amount": 3.64,
+            "unit": "g",
+            "percentOfDailyNeeds": 21.65
+          },
+          {
+            "name": "Poly Unsaturated Fat",
+            "amount": 0.21,
+            "unit": "g",
+            "percentOfDailyNeeds": 0.0
+          },
+          {
+            "name": "Protein",
+            "amount": 3.03,
+            "unit": "g",
+            "percentOfDailyNeeds": 158.73
+          },
+          {
+            "name": "Vitamin B2",
+            "amount": 0.08,
+            "unit": "mg",
+            "percentOfDailyNeeds": 31.58
+          },
+          {
+            "name": "Cholesterol",
+            "amount": 0.0,
+            "unit": "mg",
+            "percentOfDailyNeeds": 73.64
+          },
+          {
+            "name": "Selenium",
+            "amount": 0.36,
+            "unit": "µg",
+            "percentOfDailyNeeds": 161.26
+          },
+          {
+            "name": "Vitamin B6",
+            "amount": 0.09,
+            "unit": "mg",
+            "percentOfDailyNeeds": 133.1
+          }
+        ]
+      },
+      {
+        "id": 5062,
+        "name": "cans swanson premium chicken breast in water",
+        "amount": 1.5,
+        "unit": "",
+        "nutrients": [
+          {
+            "name": "Vitamin B12",
+            "amount": 0.68,
+            "unit": "µg",
+            "percentOfDailyNeeds": 11.3
+          },
+          {
+            "name": "Copper",
+            "amount": 0.09,
+            "unit": "mg",
+            "percentOfDailyNeeds": 11.47
+          },
+          {
+            "name": "Zinc",
+            "amount": 1.97,
+            "unit": "mg",
+            "percentOfDailyNeeds": 17.96
+          },
+          {
+            "name": "Folate",
+            "amount": 13.56,
+            "unit": "µg",
+            "percentOfDailyNeeds": 22.39
+          },
+          {
+            "name": "Phosphorus",
+            "amount": 711.9,
+            "unit": "mg",
+            "percentOfDailyNeeds": 81.66
+          },
+          {
+            "name": "Iron",
+            "amount": 1.25,
+            "unit": "mg",
+            "percentOfDailyNeeds": 22.01
+          },
+          {
+            "name": "Potassium",
+            "amount": 1254.3,
+            "unit": "mg",
+            "percentOfDailyNeeds": 43.31
+          },
+          {
+            "name": "Lycopene",
+            "amount": 0.0,
+            "unit": "µg",
+            "percentOfDailyNeeds": 0.0
+          },
+          {
+            "name": "Vitamin C",
+            "amount": 4.07,
+            "unit": "mg",
+            "percentOfDailyNeeds": 16.4
+          },
+          {
+            "name": "Vitamin A",
+            "amount": 101.7,
+            "unit": "IU",
+            "percentOfDailyNeeds": 97.83
+          },
+          {
+            "name": "Vitamin B3",
+            "amount": 35.36,
+            "unit": "mg",
+            "percentOfDailyNeeds": 192.05
+          },
+          {
+            "name": "Carbohydrates",
+            "amount": 0.0,
+            "unit": "g",
+            "percentOfDailyNeeds": 16.41
+          },
+          {
+            "name": "Calcium",
+            "amount": 16.95,
+            "unit": "mg",
+            "percentOfDailyNeeds": 5.32
+          },
+          {
+            "name": "Saturated Fat",
+            "amount": 1.92,
+            "unit": "g",
+            "percentOfDailyNeeds": 53.97
+          },
+          {
+            "name": "Sugar",
+            "amount": 0.0,
+            "unit": "g",
+            "percentOfDailyNeeds": 0.93
+          },
+          {
+            "name": "Mono Unsaturated Fat",
+            "amount": 2.59,
+            "unit": "g",
+            "percentOfDailyNeeds": 0.0
+          },
+          {
+            "name": "Caffeine",
+            "amount": 0.0,
+            "unit": "mg",
+            "percentOfDailyNeeds": 0.0
+          },
+          {
+            "name": "Sodium",
+            "amount": 393.24,
+            "unit": "mg",
+            "percentOfDailyNeeds": 41.07
+          },
+          {
+            "name": "Alcohol",
+            "amount": 0.0,
+            "unit": "g",
+            "percentOfDailyNeeds": 100.0
+          },
+          {
+            "name": "Fat",
+            "amount": 8.78,
+            "unit": "g",
+            "percentOfDailyNeeds": 46.54
+          },
+          {
+            "name": "Magnesium",
+            "amount": 88.14,
+            "unit": "mg",
+            "percentOfDailyNeeds": 30.15
+          },
+          {
+            "name": "Choline",
+            "amount": 248.83,
+            "unit": "mg",
+            "percentOfDailyNeeds": 0.0
+          },
+          {
+            "name": "Net Carbohydrates",
+            "amount": 0.0,
+            "unit": "g",
+            "percentOfDailyNeeds": 15.93
+          },
+          {
+            "name": "Folic Acid",
+            "amount": 0.0,
+            "unit": "µg",
+            "percentOfDailyNeeds": 0.0
+          },
+          {
+            "name": "Vitamin B5",
+            "amount": 4.83,
+            "unit": "mg",
+            "percentOfDailyNeeds": 52.66
+          },
+          {
+            "name": "Vitamin E",
+            "amount": 0.64,
+            "unit": "mg",
+            "percentOfDailyNeeds": 6.47
+          },
+          {
+            "name": "Vitamin B1",
+            "amount": 0.22,
+            "unit": "mg",
+            "percentOfDailyNeeds": 34.86
+          },
+          {
+            "name": "Vitamin K",
+            "amount": 0.68,
+            "unit": "µg",
+            "percentOfDailyNeeds": 5.57
+          },
+          {
+            "name": "Vitamin D",
+            "amount": 0.34,
+            "unit": "µg",
+            "percentOfDailyNeeds": 2.26
+          },
+          {
+            "name": "Manganese",
+            "amount": 0.05,
+            "unit": "mg",
+            "percentOfDailyNeeds": 29.31
+          },
+          {
+            "name": "Trans Fat",
+            "amount": 0.04,
+            "unit": "g",
+            "percentOfDailyNeeds": 406.8
+          },
+          {
+            "name": "Calories",
+            "amount": 386.46,
+            "unit": "kcal",
+            "percentOfDailyNeeds": 40.12
+          },
+          {
+            "name": "Fiber",
+            "amount": 0.0,
+            "unit": "g",
+            "percentOfDailyNeeds": 21.65
+          },
+          {
+            "name": "Poly Unsaturated Fat",
+            "amount": 1.35,
+            "unit": "g",
+            "percentOfDailyNeeds": 0.0
+          },
+          {
+            "name": "Protein",
+            "amount": 71.97,
+            "unit": "g",
+            "percentOfDailyNeeds": 158.73
+          },
+          {
+            "name": "Vitamin B2",
+            "amount": 0.34,
+            "unit": "mg",
+            "percentOfDailyNeeds": 31.58
+          },
+          {
+            "name": "Cholesterol",
+            "amount": 216.96,
+            "unit": "mg",
+            "percentOfDailyNeeds": 73.64
+          },
+          {
+            "name": "Selenium",
+            "amount": 108.48,
+            "unit": "µg",
+            "percentOfDailyNeeds": 161.26
+          },
+          {
+            "name": "Vitamin B6",
+            "amount": 2.54,
+            "unit": "mg",
+            "percentOfDailyNeeds": 133.1
+          }
+        ]
+      }
+    ],
+    "caloricBreakdown": {
+      "percentProtein": 40.36,
+      "percentFat": 34.61,
+      "percentCarbs": 25.03
+    },
+    "weightPerServing": {
+      "amount": 550,
+      "unit": "g"
+    }
+  },
+  "summary": "4 Ingredient Chicken Pot Pie might be a good recipe to expand your main course recipe box. This recipe serves 6 and costs $4.41 per serving. One serving contains <b>802 calories</b>, <b>79g of protein</b>, and <b>30g of fat</b>. Head to the store and pick up pie crust, campbell's chicken gravy, cans swanson premium chicken breast in water, and a few other things to make it today. It is a good option if you're following a <b>dairy free</b> diet. 24 people have tried and liked this recipe. From preparation to the plate, this recipe takes approximately <b>45 minutes</b>. It is brought to you by Foodista. All things considered, we decided this recipe <b>deserves a spoonacular score of 90%</b>. This score is excellent. Try <a href=\"https://spoonacular.com/recipes/instant-pot-5-ingredient-chicken-tacos-885703\">Instant Pot 5-Ingredient Chicken Tacos</a>, <a href=\"https://spoonacular.com/recipes/5-ingredient-crock-pot-mexican-shredded-chicken-1724689\">5-Ingredient Crock Pot Mexican Shredded Chicken</a>, and <a href=\"https://spoonacular.com/recipes/4-ingredient-mini-chicken-pot-pies-simple-meals-616029\">4-Ingredient Mini Chicken Pot Pies | Simple Meals</a> for similar recipes.",
+  "cuisines": [],
+  "dishTypes": [
+    "lunch",
+    "main course",
+    "main dish",
+    "dinner"
+  ],
+  "diets": [
+    "dairy free"
+  ],
+  "occasions": [],
+  "instructions": "Let the pie crusts stand at room temperature for 15 minutes or until they're easy to handle. Place 1 pie crust into a 9-inch pie plate.\nStir the gravy, vegetables and chicken in a medium bowl. Spoon the chicken mixture into the pie plate. Place the remaining pie crust over the filling. Press the edges to seal. Cut several slits in the top crust.\nBake at 400F. for 45 minutes or until the crust is golden brown.\nUse a combination of sliced carrots, peas and cubed potatoes.",
+  "analyzedInstructions": [
+    {
+      "name": "",
+      "steps": [
+        {
+          "number": 1,
+          "step": "Let the pie crusts stand at room temperature for 15 minutes or until they're easy to handle.",
+          "ingredients": [
+            {
+              "id": 18334,
+              "name": "pie crust",
+              "localizedName": "pie crust",
+              "image": "pie-crust.jpg"
+            }
+          ],
+          "equipment": [],
+          "length": {
+            "number": 15,
+            "unit": "minutes"
+          }
+        },
+        {
+          "number": 2,
+          "step": "Place 1 pie crust into a 9-inch pie plate.",
+          "ingredients": [
+            {
+              "id": 18334,
+              "name": "pie crust",
+              "localizedName": "pie crust",
+              "image": "pie-crust.jpg"
+            }
+          ],
+          "equipment": []
+        },
+        {
+          "number": 3,
+          "step": "Stir the gravy, vegetables and chicken in a medium bowl. Spoon the chicken mixture into the pie plate.",
+          "ingredients": [
+            {
+              "id": 11583,
+              "name": "vegetable",
+              "localizedName": "vegetable",
+              "image": "https://spoonacular.com/cdn/ingredients_100x100/mixed-vegetables.png"
+            },
+            {
+              "id": 0,
+              "name": "chicken",
+              "localizedName": "chicken",
+              "image": "https://spoonacular.com/cdn/ingredients_100x100/whole-chicken.jpg"
+            },
+            {
+              "id": 6997,
+              "name": "gravy",
+              "localizedName": "gravy",
+              "image": "gravy.jpg"
+            }
+          ],
+          "equipment": [
+            {
+              "id": 404783,
+              "name": "bowl",
+              "localizedName": "bowl",
+              "image": "https://spoonacular.com/cdn/equipment_100x100/bowl.jpg"
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "step": "Place the remaining pie crust over the filling. Press the edges to seal.",
+          "ingredients": [
+            {
+              "id": 18334,
+              "name": "pie crust",
+              "localizedName": "pie crust",
+              "image": "pie-crust.jpg"
+            }
+          ],
+          "equipment": []
+        },
+        {
+          "number": 5,
+          "step": "Cut several slits in the top crust.",
+          "ingredients": [
+            {
+              "id": 0,
+              "name": "crust",
+              "localizedName": "crust",
+              "image": ""
+            }
+          ],
+          "equipment": []
+        },
+        {
+          "number": 6,
+          "step": "Bake at 400F. for 45 minutes or until the crust is golden brown.",
+          "ingredients": [
+            {
+              "id": 0,
+              "name": "crust",
+              "localizedName": "crust",
+              "image": ""
+            }
+          ],
+          "equipment": [
+            {
+              "id": 404784,
+              "name": "oven",
+              "localizedName": "oven",
+              "image": "https://spoonacular.com/cdn/equipment_100x100/oven.jpg",
+              "temperature": {
+                "number": 400.0,
+                "unit": "Fahrenheit"
+              }
+            }
+          ],
+          "length": {
+            "number": 45,
+            "unit": "minutes"
+          }
+        },
+        {
+          "number": 7,
+          "step": "Use a combination of sliced carrots, peas and cubed potatoes.",
+          "ingredients": [
+            {
+              "id": 11352,
+              "name": "potato",
+              "localizedName": "potato",
+              "image": "potatoes-yukon-gold.png"
+            },
+            {
+              "id": 11124,
+              "name": "carrot",
+              "localizedName": "carrot",
+              "image": "sliced-carrot.png"
+            },
+            {
+              "id": 11304,
+              "name": "peas",
+              "localizedName": "peas",
+              "image": "peas.jpg"
+            }
+          ],
+          "equipment": []
+        }
+      ]
+    }
+  ],
+  "spoonacularScore": 94.77445983886719,
+  "spoonacularSourceUrl": "https://spoonacular.com/4-ingredient-chicken-pot-pie-631868"
+}

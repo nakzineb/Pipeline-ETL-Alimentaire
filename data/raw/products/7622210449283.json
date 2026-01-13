@@ -1,0 +1,21 @@
+{
+  "code_barres": "7622210449283",
+  "nom": "Prince Goût Chocolat",
+  "nom_generique": "BISCUITS FOURRÉS (35%) PARFUM CHOCOLAT",
+  "marque": "LU",
+  "brands_tags": "lu",
+  "image": "https://images.openfoodfacts.org/images/products/762/221/044/9283/front_en.605.400.jpg",
+  "score_nutritionnel": "e",
+  "poids_unite": "300 g",
+  "emballage": "Packet,Hdpe film-packet,Etui en carton,Film en plastique",
+  "categories": "en:snacks,en:breakfasts,en:sweet-snacks,en:biscuits-and-cakes,en:biscuits-and-crackers,en:biscuits,en:filled-biscuits,en:sandwich-biscuits",
+  "pays_origine": "",
+  "fabricant": "",
+  "pays_commercialisation": "en:algeria,en:belgium,en:france,en:french-polynesia,en:germany,en:guadeloupe,en:hungary,en:luxembourg,en:martinique,en:morocco,en:new-caledonia,en:reunion,en:spain,en:switzerland,en:united-states",
+  "distributeur": "Carrefour Market,Magasins U,Auchan,Intermarché,Carrefour,Casino,Cora,Bi1,carrefour.fr,Netto,bannete,E.Leclerc",
+  "source": "https://world.openfoodfacts.org/product/7622210449283",
+  "protides": 6.5,
+  "glucides": 70,
+  "lipides": 17.5,
+  "calories": 465
+}

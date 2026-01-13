@@ -1,0 +1,2698 @@
+{
+  "id": 646651,
+  "image": "https://img.spoonacular.com/recipes/646651-556x370.jpg",
+  "imageType": "jpg",
+  "title": "Herb chicken with sweet potato mash and sautéed broccoli",
+  "readyInMinutes": 45,
+  "servings": 4,
+  "sourceUrl": "https://www.foodista.com/recipe/NHZKT2K8/serve-a-sensationally-seasoned-chicken-dish",
+  "vegetarian": false,
+  "vegan": false,
+  "glutenFree": true,
+  "dairyFree": false,
+  "veryHealthy": true,
+  "cheap": false,
+  "veryPopular": false,
+  "sustainable": false,
+  "lowFodmap": false,
+  "weightWatcherSmartPoints": 11,
+  "gaps": "no",
+  "preparationMinutes": null,
+  "cookingMinutes": null,
+  "aggregateLikes": 9,
+  "healthScore": 81.0,
+  "creditsText": "foodista.com",
+  "license": null,
+  "sourceName": "foodista.com",
+  "pricePerServing": 312.55,
+  "extendedIngredients": [
+    {
+      "id": 11090,
+      "aisle": "Produce",
+      "image": "broccoli.jpg",
+      "consistency": "SOLID",
+      "name": "broccoli",
+      "nameClean": "broccoli",
+      "original": "1 medium head of broccoli, cut into florets",
+      "originalName": "broccoli, cut into florets",
+      "amount": 1.0,
+      "unit": "medium head",
+      "meta": [
+        "cut into florets"
+      ],
+      "measures": {
+        "us": {
+          "amount": 1.0,
+          "unitShort": "medium head",
+          "unitLong": "medium head"
+        },
+        "metric": {
+          "amount": 1.0,
+          "unitShort": "medium head",
+          "unitLong": "medium head"
+        }
+      }
+    },
+    {
+      "id": 1002044,
+      "aisle": "Produce",
+      "image": "lemon-basil.jpg",
+      "consistency": "SOLID",
+      "name": "pack maggi so herbs",
+      "nameClean": "pack maggi so herbs",
+      "original": "1 x pack Maggi So Juicy Mixed Herbs",
+      "originalName": "1 x pack Maggi So Juicy Mixed Herbs",
+      "amount": 4.0,
+      "unit": "servings",
+      "meta": [
+        "mixed",
+        "juicy"
+      ],
+      "measures": {
+        "us": {
+          "amount": 4.0,
+          "unitShort": "servings",
+          "unitLong": "servings"
+        },
+        "metric": {
+          "amount": 4.0,
+          "unitShort": "servings",
+          "unitLong": "servings"
+        }
+      }
+    },
+    {
+      "id": 4053,
+      "aisle": "Oil, Vinegar, Salad Dressing",
+      "image": "olive-oil.jpg",
+      "consistency": "LIQUID",
+      "name": "olive oil",
+      "nameClean": "olive oil",
+      "original": "1/4 cup olive oil (60 mL)",
+      "originalName": "1/4 cup olive oil",
+      "amount": 60.0,
+      "unit": "mL",
+      "meta": [],
+      "measures": {
+        "us": {
+          "amount": 54.779,
+          "unitShort": "mL",
+          "unitLong": "mLs"
+        },
+        "metric": {
+          "amount": 60.0,
+          "unitShort": "mL",
+          "unitLong": "mLs"
+        }
+      }
+    },
+    {
+      "id": 11353,
+      "aisle": "Produce",
+      "image": "russet-or-idaho-potatoes.png",
+      "consistency": "SOLID",
+      "name": "russet potato",
+      "nameClean": "russet potato",
+      "original": "1 large Russet potato, peeled and diced",
+      "originalName": "Russet potato, peeled and diced",
+      "amount": 1.0,
+      "unit": "large",
+      "meta": [
+        "diced",
+        "peeled"
+      ],
+      "measures": {
+        "us": {
+          "amount": 1.0,
+          "unitShort": "large",
+          "unitLong": "large"
+        },
+        "metric": {
+          "amount": 1.0,
+          "unitShort": "large",
+          "unitLong": "large"
+        }
+      }
+    },
+    {
+      "id": 1002030,
+      "aisle": "Spices and Seasonings",
+      "image": "pepper.jpg",
+      "consistency": "SOLID",
+      "name": "pepper and salt",
+      "nameClean": "pepper and salt",
+      "original": "Freshly ground black pepper and salt",
+      "originalName": "Freshly ground black pepper and salt",
+      "amount": 4.0,
+      "unit": "servings",
+      "meta": [
+        "black",
+        "freshly ground"
+      ],
+      "measures": {
+        "us": {
+          "amount": 4.0,
+          "unitShort": "servings",
+          "unitLong": "servings"
+        },
+        "metric": {
+          "amount": 4.0,
+          "unitShort": "servings",
+          "unitLong": "servings"
+        }
+      }
+    },
+    {
+      "id": 1055062,
+      "aisle": "Meat",
+      "image": "chicken-breasts.png",
+      "consistency": "SOLID",
+      "name": "chicken breasts",
+      "nameClean": "chicken breasts",
+      "original": "1 1/2 pounds of boneless, skinless chicken breasts",
+      "originalName": "boneless, skinless chicken breasts",
+      "amount": 1.5,
+      "unit": "pounds",
+      "meta": [
+        "boneless",
+        "skinless"
+      ],
+      "measures": {
+        "us": {
+          "amount": 1.5,
+          "unitShort": "lb",
+          "unitLong": "pounds"
+        },
+        "metric": {
+          "amount": 680.389,
+          "unitShort": "g",
+          "unitLong": "grams"
+        }
+      }
+    },
+    {
+      "id": 11507,
+      "aisle": "Produce",
+      "image": "sweet-potato.png",
+      "consistency": "SOLID",
+      "name": "sweet potatoes",
+      "nameClean": "sweet potatoes",
+      "original": "3 large sweet potatoes, peeled and diced",
+      "originalName": "sweet potatoes, peeled and diced",
+      "amount": 3.0,
+      "unit": "large",
+      "meta": [
+        "diced",
+        "peeled"
+      ],
+      "measures": {
+        "us": {
+          "amount": 3.0,
+          "unitShort": "large",
+          "unitLong": "larges"
+        },
+        "metric": {
+          "amount": 3.0,
+          "unitShort": "large",
+          "unitLong": "larges"
+        }
+      }
+    },
+    {
+      "id": 1145,
+      "aisle": "Milk, Eggs, Other Dairy",
+      "image": "butter-sliced.jpg",
+      "consistency": "SOLID",
+      "name": "butter",
+      "nameClean": "butter",
+      "original": "2 tablespoons Chilled unsalted butter",
+      "originalName": "Chilled unsalted butter",
+      "amount": 2.0,
+      "unit": "tablespoons",
+      "meta": [
+        "unsalted",
+        "chilled"
+      ],
+      "measures": {
+        "us": {
+          "amount": 2.0,
+          "unitShort": "Tbsps",
+          "unitLong": "Tbsps"
+        },
+        "metric": {
+          "amount": 2.0,
+          "unitShort": "Tbsps",
+          "unitLong": "Tbsps"
+        }
+      }
+    }
+  ],
+  "nutrition": {
+    "nutrients": [
+      {
+        "name": "Calories",
+        "amount": 709.73,
+        "unit": "kcal",
+        "percentOfDailyNeeds": 35.49
+      },
+      {
+        "name": "Fat",
+        "amount": 24.56,
+        "unit": "g",
+        "percentOfDailyNeeds": 37.78
+      },
+      {
+        "name": "Saturated Fat",
+        "amount": 6.7,
+        "unit": "g",
+        "percentOfDailyNeeds": 41.85
+      },
+      {
+        "name": "Carbohydrates",
+        "amount": 78.19,
+        "unit": "g",
+        "percentOfDailyNeeds": 26.06
+      },
+      {
+        "name": "Net Carbohydrates",
+        "amount": 65.33,
+        "unit": "g",
+        "percentOfDailyNeeds": 23.76
+      },
+      {
+        "name": "Sugar",
+        "amount": 13.83,
+        "unit": "g",
+        "percentOfDailyNeeds": 15.36
+      },
+      {
+        "name": "Cholesterol",
+        "amount": 123.91,
+        "unit": "mg",
+        "percentOfDailyNeeds": 41.3
+      },
+      {
+        "name": "Sodium",
+        "amount": 393.48,
+        "unit": "mg",
+        "percentOfDailyNeeds": 17.11
+      },
+      {
+        "name": "Alcohol",
+        "amount": 0.0,
+        "unit": "g",
+        "percentOfDailyNeeds": 100.0
+      },
+      {
+        "name": "Alcohol %",
+        "amount": 0.0,
+        "unit": "%",
+        "percentOfDailyNeeds": 100.0
+      },
+      {
+        "name": "Protein",
+        "amount": 46.51,
+        "unit": "g",
+        "percentOfDailyNeeds": 93.02
+      },
+      {
+        "name": "Vitamin A",
+        "amount": 37456.74,
+        "unit": "IU",
+        "percentOfDailyNeeds": 749.13
+      },
+      {
+        "name": "Vitamin C",
+        "amount": 149.36,
+        "unit": "mg",
+        "percentOfDailyNeeds": 181.05
+      },
+      {
+        "name": "Vitamin K",
+        "amount": 178.83,
+        "unit": "µg",
+        "percentOfDailyNeeds": 170.31
+      },
+      {
+        "name": "Vitamin B6",
+        "amount": 2.39,
+        "unit": "mg",
+        "percentOfDailyNeeds": 119.74
+      },
+      {
+        "name": "Vitamin B3",
+        "amount": 21.11,
+        "unit": "mg",
+        "percentOfDailyNeeds": 105.55
+      },
+      {
+        "name": "Selenium",
+        "amount": 60.21,
+        "unit": "µg",
+        "percentOfDailyNeeds": 86.02
+      },
+      {
+        "name": "Potassium",
+        "amount": 2362.76,
+        "unit": "mg",
+        "percentOfDailyNeeds": 67.51
+      },
+      {
+        "name": "Phosphorus",
+        "amount": 631.07,
+        "unit": "mg",
+        "percentOfDailyNeeds": 63.11
+      },
+      {
+        "name": "Manganese",
+        "amount": 1.18,
+        "unit": "mg",
+        "percentOfDailyNeeds": 59.17
+      },
+      {
+        "name": "Vitamin B5",
+        "amount": 5.63,
+        "unit": "mg",
+        "percentOfDailyNeeds": 56.26
+      },
+      {
+        "name": "Fiber",
+        "amount": 12.86,
+        "unit": "g",
+        "percentOfDailyNeeds": 51.43
+      },
+      {
+        "name": "Magnesium",
+        "amount": 162.7,
+        "unit": "mg",
+        "percentOfDailyNeeds": 40.68
+      },
+      {
+        "name": "Folate",
+        "amount": 145.12,
+        "unit": "µg",
+        "percentOfDailyNeeds": 36.28
+      },
+      {
+        "name": "Vitamin B1",
+        "amount": 0.49,
+        "unit": "mg",
+        "percentOfDailyNeeds": 32.83
+      },
+      {
+        "name": "Vitamin B2",
+        "amount": 0.54,
+        "unit": "mg",
+        "percentOfDailyNeeds": 31.65
+      },
+      {
+        "name": "Copper",
+        "amount": 0.61,
+        "unit": "mg",
+        "percentOfDailyNeeds": 30.53
+      },
+      {
+        "name": "Vitamin E",
+        "amount": 4.33,
+        "unit": "mg",
+        "percentOfDailyNeeds": 28.88
+      },
+      {
+        "name": "Iron",
+        "amount": 4.24,
+        "unit": "mg",
+        "percentOfDailyNeeds": 23.55
+      },
+      {
+        "name": "Zinc",
+        "amount": 2.67,
+        "unit": "mg",
+        "percentOfDailyNeeds": 17.77
+      },
+      {
+        "name": "Calcium",
+        "amount": 174.24,
+        "unit": "mg",
+        "percentOfDailyNeeds": 17.42
+      },
+      {
+        "name": "Vitamin B12",
+        "amount": 0.35,
+        "unit": "µg",
+        "percentOfDailyNeeds": 5.87
+      },
+      {
+        "name": "Vitamin D",
+        "amount": 0.28,
+        "unit": "µg",
+        "percentOfDailyNeeds": 1.83
+      }
+    ],
+    "properties": [
+      {
+        "name": "Glycemic Index",
+        "amount": 69.19,
+        "unit": ""
+      },
+      {
+        "name": "Glycemic Load",
+        "amount": 40.42,
+        "unit": ""
+      },
+      {
+        "name": "Inflammation Score",
+        "amount": -10.0,
+        "unit": ""
+      },
+      {
+        "name": "Nutrition Score",
+        "amount": 50.034347663755,
+        "unit": "%"
+      }
+    ],
+    "flavonoids": [
+      {
+        "name": "Cyanidin",
+        "amount": 0.0,
+        "unit": "mg"
+      },
+      {
+        "name": "Petunidin",
+        "amount": 0.0,
+        "unit": "mg"
+      },
+      {
+        "name": "Delphinidin",
+        "amount": 0.0,
+        "unit": "mg"
+      },
+      {
+        "name": "Malvidin",
+        "amount": 0.0,
+        "unit": "mg"
+      },
+      {
+        "name": "Pelargonidin",
+        "amount": 0.0,
+        "unit": "mg"
+      },
+      {
+        "name": "Peonidin",
+        "amount": 0.0,
+        "unit": "mg"
+      },
+      {
+        "name": "Catechin",
+        "amount": 0.0,
+        "unit": "mg"
+      },
+      {
+        "name": "Epigallocatechin",
+        "amount": 0.0,
+        "unit": "mg"
+      },
+      {
+        "name": "Epicatechin",
+        "amount": 0.0,
+        "unit": "mg"
+      },
+      {
+        "name": "Epicatechin 3-gallate",
+        "amount": 0.0,
+        "unit": "mg"
+      },
+      {
+        "name": "Epigallocatechin 3-gallate",
+        "amount": 0.0,
+        "unit": "mg"
+      },
+      {
+        "name": "Theaflavin",
+        "amount": 0.0,
+        "unit": ""
+      },
+      {
+        "name": "Thearubigins",
+        "amount": 0.0,
+        "unit": ""
+      },
+      {
+        "name": "Eriodictyol",
+        "amount": 0.0,
+        "unit": ""
+      },
+      {
+        "name": "Hesperetin",
+        "amount": 0.0,
+        "unit": "mg"
+      },
+      {
+        "name": "Naringenin",
+        "amount": 0.0,
+        "unit": "mg"
+      },
+      {
+        "name": "Apigenin",
+        "amount": 0.04,
+        "unit": "mg"
+      },
+      {
+        "name": "Luteolin",
+        "amount": 1.28,
+        "unit": "mg"
+      },
+      {
+        "name": "Isorhamnetin",
+        "amount": 0.0,
+        "unit": "mg"
+      },
+      {
+        "name": "Kaempferol",
+        "amount": 11.94,
+        "unit": "mg"
+      },
+      {
+        "name": "Myricetin",
+        "amount": 0.17,
+        "unit": "mg"
+      },
+      {
+        "name": "Quercetin",
+        "amount": 4.98,
+        "unit": "mg"
+      },
+      {
+        "name": "Theaflavin-3,3'-digallate",
+        "amount": 0.0,
+        "unit": ""
+      },
+      {
+        "name": "Theaflavin-3'-gallate",
+        "amount": 0.0,
+        "unit": ""
+      },
+      {
+        "name": "Theaflavin-3-gallate",
+        "amount": 0.0,
+        "unit": ""
+      },
+      {
+        "name": "Gallocatechin",
+        "amount": 0.0,
+        "unit": "mg"
+      }
+    ],
+    "ingredients": [
+      {
+        "id": 11090,
+        "name": "broccoli",
+        "amount": 0.25,
+        "unit": "medium head",
+        "nutrients": [
+          {
+            "name": "Vitamin B12",
+            "amount": 0.0,
+            "unit": "µg",
+            "percentOfDailyNeeds": 5.87
+          },
+          {
+            "name": "Copper",
+            "amount": 0.07,
+            "unit": "mg",
+            "percentOfDailyNeeds": 30.53
+          },
+          {
+            "name": "Zinc",
+            "amount": 0.62,
+            "unit": "mg",
+            "percentOfDailyNeeds": 17.77
+          },
+          {
+            "name": "Folate",
+            "amount": 95.76,
+            "unit": "µg",
+            "percentOfDailyNeeds": 36.28
+          },
+          {
+            "name": "Phosphorus",
+            "amount": 100.32,
+            "unit": "mg",
+            "percentOfDailyNeeds": 63.11
+          },
+          {
+            "name": "Iron",
+            "amount": 1.11,
+            "unit": "mg",
+            "percentOfDailyNeeds": 23.55
+          },
+          {
+            "name": "Potassium",
+            "amount": 480.32,
+            "unit": "mg",
+            "percentOfDailyNeeds": 67.51
+          },
+          {
+            "name": "Lycopene",
+            "amount": 0.0,
+            "unit": "µg",
+            "percentOfDailyNeeds": 0.0
+          },
+          {
+            "name": "Vitamin C",
+            "amount": 135.58,
+            "unit": "mg",
+            "percentOfDailyNeeds": 181.05
+          },
+          {
+            "name": "Vitamin A",
+            "amount": 946.96,
+            "unit": "IU",
+            "percentOfDailyNeeds": 749.13
+          },
+          {
+            "name": "Vitamin B3",
+            "amount": 0.97,
+            "unit": "mg",
+            "percentOfDailyNeeds": 105.55
+          },
+          {
+            "name": "Carbohydrates",
+            "amount": 10.09,
+            "unit": "g",
+            "percentOfDailyNeeds": 26.06
+          },
+          {
+            "name": "Calcium",
+            "amount": 71.44,
+            "unit": "mg",
+            "percentOfDailyNeeds": 17.42
+          },
+          {
+            "name": "Saturated Fat",
+            "amount": 0.17,
+            "unit": "g",
+            "percentOfDailyNeeds": 41.85
+          },
+          {
+            "name": "Sugar",
+            "amount": 2.58,
+            "unit": "g",
+            "percentOfDailyNeeds": 15.36
+          },
+          {
+            "name": "Mono Unsaturated Fat",
+            "amount": 0.05,
+            "unit": "g",
+            "percentOfDailyNeeds": 0.0
+          },
+          {
+            "name": "Caffeine",
+            "amount": 0.0,
+            "unit": "mg",
+            "percentOfDailyNeeds": 0.0
+          },
+          {
+            "name": "Sodium",
+            "amount": 50.16,
+            "unit": "mg",
+            "percentOfDailyNeeds": 17.11
+          },
+          {
+            "name": "Alcohol",
+            "amount": 0.0,
+            "unit": "g",
+            "percentOfDailyNeeds": 100.0
+          },
+          {
+            "name": "Fat",
+            "amount": 0.56,
+            "unit": "g",
+            "percentOfDailyNeeds": 37.78
+          },
+          {
+            "name": "Magnesium",
+            "amount": 31.92,
+            "unit": "mg",
+            "percentOfDailyNeeds": 40.68
+          },
+          {
+            "name": "Choline",
+            "amount": 28.42,
+            "unit": "mg",
+            "percentOfDailyNeeds": 0.0
+          },
+          {
+            "name": "Net Carbohydrates",
+            "amount": 6.14,
+            "unit": "g",
+            "percentOfDailyNeeds": 23.76
+          },
+          {
+            "name": "Folic Acid",
+            "amount": 0.0,
+            "unit": "µg",
+            "percentOfDailyNeeds": 0.0
+          },
+          {
+            "name": "Vitamin B5",
+            "amount": 0.87,
+            "unit": "mg",
+            "percentOfDailyNeeds": 56.26
+          },
+          {
+            "name": "Vitamin E",
+            "amount": 1.19,
+            "unit": "mg",
+            "percentOfDailyNeeds": 28.88
+          },
+          {
+            "name": "Vitamin B1",
+            "amount": 0.11,
+            "unit": "mg",
+            "percentOfDailyNeeds": 32.83
+          },
+          {
+            "name": "Vitamin K",
+            "amount": 155.04,
+            "unit": "µg",
+            "percentOfDailyNeeds": 170.31
+          },
+          {
+            "name": "Manganese",
+            "amount": 0.32,
+            "unit": "mg",
+            "percentOfDailyNeeds": 59.17
+          },
+          {
+            "name": "Vitamin D",
+            "amount": 0.0,
+            "unit": "µg",
+            "percentOfDailyNeeds": 1.83
+          },
+          {
+            "name": "Calories",
+            "amount": 51.68,
+            "unit": "kcal",
+            "percentOfDailyNeeds": 35.49
+          },
+          {
+            "name": "Fiber",
+            "amount": 3.95,
+            "unit": "g",
+            "percentOfDailyNeeds": 51.43
+          },
+          {
+            "name": "Poly Unsaturated Fat",
+            "amount": 0.17,
+            "unit": "g",
+            "percentOfDailyNeeds": 0.0
+          },
+          {
+            "name": "Protein",
+            "amount": 4.29,
+            "unit": "g",
+            "percentOfDailyNeeds": 93.02
+          },
+          {
+            "name": "Vitamin B2",
+            "amount": 0.18,
+            "unit": "mg",
+            "percentOfDailyNeeds": 31.65
+          },
+          {
+            "name": "Cholesterol",
+            "amount": 0.0,
+            "unit": "mg",
+            "percentOfDailyNeeds": 41.3
+          },
+          {
+            "name": "Selenium",
+            "amount": 3.8,
+            "unit": "µg",
+            "percentOfDailyNeeds": 86.02
+          },
+          {
+            "name": "Vitamin B6",
+            "amount": 0.27,
+            "unit": "mg",
+            "percentOfDailyNeeds": 119.74
+          }
+        ]
+      },
+      {
+        "id": 1002044,
+        "name": "pack maggi so herbs",
+        "amount": 1.0,
+        "unit": "servings",
+        "nutrients": [
+          {
+            "name": "Vitamin B12",
+            "amount": 0.0,
+            "unit": "µg",
+            "percentOfDailyNeeds": 5.87
+          },
+          {
+            "name": "Copper",
+            "amount": 0.01,
+            "unit": "mg",
+            "percentOfDailyNeeds": 30.53
+          },
+          {
+            "name": "Zinc",
+            "amount": 0.02,
+            "unit": "mg",
+            "percentOfDailyNeeds": 17.77
+          },
+          {
+            "name": "Folate",
+            "amount": 1.36,
+            "unit": "µg",
+            "percentOfDailyNeeds": 36.28
+          },
+          {
+            "name": "Phosphorus",
+            "amount": 1.12,
+            "unit": "mg",
+            "percentOfDailyNeeds": 63.11
+          },
+          {
+            "name": "Iron",
+            "amount": 0.06,
+            "unit": "mg",
+            "percentOfDailyNeeds": 23.55
+          },
+          {
+            "name": "Potassium",
+            "amount": 5.9,
+            "unit": "mg",
+            "percentOfDailyNeeds": 67.51
+          },
+          {
+            "name": "Lycopene",
+            "amount": 0.0,
+            "unit": "µg",
+            "percentOfDailyNeeds": 0.0
+          },
+          {
+            "name": "Vitamin C",
+            "amount": 0.36,
+            "unit": "mg",
+            "percentOfDailyNeeds": 181.05
+          },
+          {
+            "name": "Vitamin A",
+            "amount": 105.5,
+            "unit": "IU",
+            "percentOfDailyNeeds": 749.13
+          },
+          {
+            "name": "Vitamin B3",
+            "amount": 0.02,
+            "unit": "mg",
+            "percentOfDailyNeeds": 105.55
+          },
+          {
+            "name": "Carbohydrates",
+            "amount": 0.05,
+            "unit": "g",
+            "percentOfDailyNeeds": 26.06
+          },
+          {
+            "name": "Calcium",
+            "amount": 3.54,
+            "unit": "mg",
+            "percentOfDailyNeeds": 17.42
+          },
+          {
+            "name": "Saturated Fat",
+            "amount": 0.0,
+            "unit": "g",
+            "percentOfDailyNeeds": 41.85
+          },
+          {
+            "name": "Sugar",
+            "amount": 0.01,
+            "unit": "g",
+            "percentOfDailyNeeds": 15.36
+          },
+          {
+            "name": "Mono Unsaturated Fat",
+            "amount": 0.0,
+            "unit": "g",
+            "percentOfDailyNeeds": 0.0
+          },
+          {
+            "name": "Caffeine",
+            "amount": 0.0,
+            "unit": "mg",
+            "percentOfDailyNeeds": 0.0
+          },
+          {
+            "name": "Sodium",
+            "amount": 0.08,
+            "unit": "mg",
+            "percentOfDailyNeeds": 17.11
+          },
+          {
+            "name": "Alcohol",
+            "amount": 0.0,
+            "unit": "g",
+            "percentOfDailyNeeds": 100.0
+          },
+          {
+            "name": "Fat",
+            "amount": 0.01,
+            "unit": "g",
+            "percentOfDailyNeeds": 37.78
+          },
+          {
+            "name": "Magnesium",
+            "amount": 1.28,
+            "unit": "mg",
+            "percentOfDailyNeeds": 40.68
+          },
+          {
+            "name": "Choline",
+            "amount": 0.23,
+            "unit": "mg",
+            "percentOfDailyNeeds": 0.0
+          },
+          {
+            "name": "Net Carbohydrates",
+            "amount": 0.02,
+            "unit": "g",
+            "percentOfDailyNeeds": 23.76
+          },
+          {
+            "name": "Folic Acid",
+            "amount": 0.0,
+            "unit": "µg",
+            "percentOfDailyNeeds": 0.0
+          },
+          {
+            "name": "Vitamin B5",
+            "amount": 0.0,
+            "unit": "mg",
+            "percentOfDailyNeeds": 56.26
+          },
+          {
+            "name": "Vitamin E",
+            "amount": 0.02,
+            "unit": "mg",
+            "percentOfDailyNeeds": 28.88
+          },
+          {
+            "name": "Vitamin B1",
+            "amount": 0.0,
+            "unit": "mg",
+            "percentOfDailyNeeds": 32.83
+          },
+          {
+            "name": "Vitamin K",
+            "amount": 8.3,
+            "unit": "µg",
+            "percentOfDailyNeeds": 170.31
+          },
+          {
+            "name": "Manganese",
+            "amount": 0.02,
+            "unit": "mg",
+            "percentOfDailyNeeds": 59.17
+          },
+          {
+            "name": "Vitamin D",
+            "amount": 0.0,
+            "unit": "µg",
+            "percentOfDailyNeeds": 1.83
+          },
+          {
+            "name": "Calories",
+            "amount": 0.46,
+            "unit": "kcal",
+            "percentOfDailyNeeds": 35.49
+          },
+          {
+            "name": "Fiber",
+            "amount": 0.03,
+            "unit": "g",
+            "percentOfDailyNeeds": 51.43
+          },
+          {
+            "name": "Poly Unsaturated Fat",
+            "amount": 0.01,
+            "unit": "g",
+            "percentOfDailyNeeds": 0.0
+          },
+          {
+            "name": "Protein",
+            "amount": 0.06,
+            "unit": "g",
+            "percentOfDailyNeeds": 93.02
+          },
+          {
+            "name": "Vitamin B2",
+            "amount": 0.0,
+            "unit": "mg",
+            "percentOfDailyNeeds": 31.65
+          },
+          {
+            "name": "Cholesterol",
+            "amount": 0.0,
+            "unit": "mg",
+            "percentOfDailyNeeds": 41.3
+          },
+          {
+            "name": "Selenium",
+            "amount": 0.01,
+            "unit": "µg",
+            "percentOfDailyNeeds": 86.02
+          },
+          {
+            "name": "Vitamin B6",
+            "amount": 0.0,
+            "unit": "mg",
+            "percentOfDailyNeeds": 119.74
+          }
+        ]
+      },
+      {
+        "id": 4053,
+        "name": "olive oil",
+        "amount": 15.0,
+        "unit": "mL",
+        "nutrients": [
+          {
+            "name": "Vitamin B12",
+            "amount": 0.0,
+            "unit": "µg",
+            "percentOfDailyNeeds": 5.87
+          },
+          {
+            "name": "Copper",
+            "amount": 0.0,
+            "unit": "mg",
+            "percentOfDailyNeeds": 30.53
+          },
+          {
+            "name": "Zinc",
+            "amount": 0.0,
+            "unit": "mg",
+            "percentOfDailyNeeds": 17.77
+          },
+          {
+            "name": "Folate",
+            "amount": 0.0,
+            "unit": "µg",
+            "percentOfDailyNeeds": 36.28
+          },
+          {
+            "name": "Phosphorus",
+            "amount": 0.0,
+            "unit": "mg",
+            "percentOfDailyNeeds": 63.11
+          },
+          {
+            "name": "Iron",
+            "amount": 0.08,
+            "unit": "mg",
+            "percentOfDailyNeeds": 23.55
+          },
+          {
+            "name": "Potassium",
+            "amount": 0.14,
+            "unit": "mg",
+            "percentOfDailyNeeds": 67.51
+          },
+          {
+            "name": "Lycopene",
+            "amount": 0.0,
+            "unit": "µg",
+            "percentOfDailyNeeds": 0.0
+          },
+          {
+            "name": "Vitamin C",
+            "amount": 0.0,
+            "unit": "mg",
+            "percentOfDailyNeeds": 181.05
+          },
+          {
+            "name": "Vitamin A",
+            "amount": 0.0,
+            "unit": "IU",
+            "percentOfDailyNeeds": 749.13
+          },
+          {
+            "name": "Vitamin B3",
+            "amount": 0.0,
+            "unit": "mg",
+            "percentOfDailyNeeds": 105.55
+          },
+          {
+            "name": "Carbohydrates",
+            "amount": 0.0,
+            "unit": "g",
+            "percentOfDailyNeeds": 26.06
+          },
+          {
+            "name": "Calcium",
+            "amount": 0.14,
+            "unit": "mg",
+            "percentOfDailyNeeds": 17.42
+          },
+          {
+            "name": "Saturated Fat",
+            "amount": 1.89,
+            "unit": "g",
+            "percentOfDailyNeeds": 41.85
+          },
+          {
+            "name": "Sugar",
+            "amount": 0.0,
+            "unit": "g",
+            "percentOfDailyNeeds": 15.36
+          },
+          {
+            "name": "Mono Unsaturated Fat",
+            "amount": 10.0,
+            "unit": "g",
+            "percentOfDailyNeeds": 0.0
+          },
+          {
+            "name": "Caffeine",
+            "amount": 0.0,
+            "unit": "mg",
+            "percentOfDailyNeeds": 0.0
+          },
+          {
+            "name": "Sodium",
+            "amount": 0.27,
+            "unit": "mg",
+            "percentOfDailyNeeds": 17.11
+          },
+          {
+            "name": "Alcohol",
+            "amount": 0.0,
+            "unit": "g",
+            "percentOfDailyNeeds": 100.0
+          },
+          {
+            "name": "Fat",
+            "amount": 13.69,
+            "unit": "g",
+            "percentOfDailyNeeds": 37.78
+          },
+          {
+            "name": "Magnesium",
+            "amount": 0.0,
+            "unit": "mg",
+            "percentOfDailyNeeds": 40.68
+          },
+          {
+            "name": "Choline",
+            "amount": 0.04,
+            "unit": "mg",
+            "percentOfDailyNeeds": 0.0
+          },
+          {
+            "name": "Net Carbohydrates",
+            "amount": 0.0,
+            "unit": "g",
+            "percentOfDailyNeeds": 23.76
+          },
+          {
+            "name": "Folic Acid",
+            "amount": 0.0,
+            "unit": "µg",
+            "percentOfDailyNeeds": 0.0
+          },
+          {
+            "name": "Vitamin B5",
+            "amount": 0.0,
+            "unit": "mg",
+            "percentOfDailyNeeds": 56.26
+          },
+          {
+            "name": "Vitamin E",
+            "amount": 1.97,
+            "unit": "mg",
+            "percentOfDailyNeeds": 28.88
+          },
+          {
+            "name": "Vitamin B1",
+            "amount": 0.0,
+            "unit": "mg",
+            "percentOfDailyNeeds": 32.83
+          },
+          {
+            "name": "Vitamin K",
+            "amount": 8.24,
+            "unit": "µg",
+            "percentOfDailyNeeds": 170.31
+          },
+          {
+            "name": "Manganese",
+            "amount": 0.0,
+            "unit": "mg",
+            "percentOfDailyNeeds": 59.17
+          },
+          {
+            "name": "Vitamin D",
+            "amount": 0.0,
+            "unit": "µg",
+            "percentOfDailyNeeds": 1.83
+          },
+          {
+            "name": "Calories",
+            "amount": 121.06,
+            "unit": "kcal",
+            "percentOfDailyNeeds": 35.49
+          },
+          {
+            "name": "Fiber",
+            "amount": 0.0,
+            "unit": "g",
+            "percentOfDailyNeeds": 51.43
+          },
+          {
+            "name": "Poly Unsaturated Fat",
+            "amount": 1.44,
+            "unit": "g",
+            "percentOfDailyNeeds": 0.0
+          },
+          {
+            "name": "Protein",
+            "amount": 0.0,
+            "unit": "g",
+            "percentOfDailyNeeds": 93.02
+          },
+          {
+            "name": "Vitamin B2",
+            "amount": 0.0,
+            "unit": "mg",
+            "percentOfDailyNeeds": 31.65
+          },
+          {
+            "name": "Cholesterol",
+            "amount": 0.0,
+            "unit": "mg",
+            "percentOfDailyNeeds": 41.3
+          },
+          {
+            "name": "Selenium",
+            "amount": 0.0,
+            "unit": "µg",
+            "percentOfDailyNeeds": 86.02
+          },
+          {
+            "name": "Vitamin B6",
+            "amount": 0.0,
+            "unit": "mg",
+            "percentOfDailyNeeds": 119.74
+          }
+        ]
+      },
+      {
+        "id": 11353,
+        "name": "russet potato",
+        "amount": 0.25,
+        "unit": "large",
+        "nutrients": [
+          {
+            "name": "Vitamin B12",
+            "amount": 0.0,
+            "unit": "µg",
+            "percentOfDailyNeeds": 5.87
+          },
+          {
+            "name": "Copper",
+            "amount": 0.1,
+            "unit": "mg",
+            "percentOfDailyNeeds": 30.53
+          },
+          {
+            "name": "Zinc",
+            "amount": 0.27,
+            "unit": "mg",
+            "percentOfDailyNeeds": 17.77
+          },
+          {
+            "name": "Folate",
+            "amount": 12.91,
+            "unit": "µg",
+            "percentOfDailyNeeds": 36.28
+          },
+          {
+            "name": "Phosphorus",
+            "amount": 50.74,
+            "unit": "mg",
+            "percentOfDailyNeeds": 63.11
+          },
+          {
+            "name": "Iron",
+            "amount": 0.79,
+            "unit": "mg",
+            "percentOfDailyNeeds": 23.55
+          },
+          {
+            "name": "Potassium",
+            "amount": 384.68,
+            "unit": "mg",
+            "percentOfDailyNeeds": 67.51
+          },
+          {
+            "name": "Lycopene",
+            "amount": 0.0,
+            "unit": "µg",
+            "percentOfDailyNeeds": 0.0
+          },
+          {
+            "name": "Vitamin C",
+            "amount": 5.26,
+            "unit": "mg",
+            "percentOfDailyNeeds": 181.05
+          },
+          {
+            "name": "Vitamin A",
+            "amount": 0.92,
+            "unit": "IU",
+            "percentOfDailyNeeds": 749.13
+          },
+          {
+            "name": "Vitamin B3",
+            "amount": 0.95,
+            "unit": "mg",
+            "percentOfDailyNeeds": 105.55
+          },
+          {
+            "name": "Carbohydrates",
+            "amount": 16.67,
+            "unit": "g",
+            "percentOfDailyNeeds": 26.06
+          },
+          {
+            "name": "Calcium",
+            "amount": 11.99,
+            "unit": "mg",
+            "percentOfDailyNeeds": 17.42
+          },
+          {
+            "name": "Saturated Fat",
+            "amount": 0.02,
+            "unit": "g",
+            "percentOfDailyNeeds": 41.85
+          },
+          {
+            "name": "Sugar",
+            "amount": 0.57,
+            "unit": "g",
+            "percentOfDailyNeeds": 15.36
+          },
+          {
+            "name": "Mono Unsaturated Fat",
+            "amount": 0.0,
+            "unit": "g",
+            "percentOfDailyNeeds": 0.0
+          },
+          {
+            "name": "Caffeine",
+            "amount": 0.0,
+            "unit": "mg",
+            "percentOfDailyNeeds": 0.0
+          },
+          {
+            "name": "Sodium",
+            "amount": 4.61,
+            "unit": "mg",
+            "percentOfDailyNeeds": 17.11
+          },
+          {
+            "name": "Fat",
+            "amount": 0.07,
+            "unit": "g",
+            "percentOfDailyNeeds": 37.78
+          },
+          {
+            "name": "Magnesium",
+            "amount": 21.22,
+            "unit": "mg",
+            "percentOfDailyNeeds": 40.68
+          },
+          {
+            "name": "Choline",
+            "amount": 11.62,
+            "unit": "mg",
+            "percentOfDailyNeeds": 0.0
+          },
+          {
+            "name": "Net Carbohydrates",
+            "amount": 15.47,
+            "unit": "g",
+            "percentOfDailyNeeds": 23.76
+          },
+          {
+            "name": "Folic Acid",
+            "amount": 0.0,
+            "unit": "µg",
+            "percentOfDailyNeeds": 0.0
+          },
+          {
+            "name": "Vitamin B5",
+            "amount": 0.28,
+            "unit": "mg",
+            "percentOfDailyNeeds": 56.26
+          },
+          {
+            "name": "Vitamin E",
+            "amount": 0.01,
+            "unit": "mg",
+            "percentOfDailyNeeds": 28.88
+          },
+          {
+            "name": "Vitamin B1",
+            "amount": 0.08,
+            "unit": "mg",
+            "percentOfDailyNeeds": 32.83
+          },
+          {
+            "name": "Vitamin K",
+            "amount": 1.66,
+            "unit": "µg",
+            "percentOfDailyNeeds": 170.31
+          },
+          {
+            "name": "Manganese",
+            "amount": 0.14,
+            "unit": "mg",
+            "percentOfDailyNeeds": 59.17
+          },
+          {
+            "name": "Vitamin D",
+            "amount": 0.0,
+            "unit": "µg",
+            "percentOfDailyNeeds": 1.83
+          },
+          {
+            "name": "Calories",
+            "amount": 72.88,
+            "unit": "kcal",
+            "percentOfDailyNeeds": 35.49
+          },
+          {
+            "name": "Fiber",
+            "amount": 1.2,
+            "unit": "g",
+            "percentOfDailyNeeds": 51.43
+          },
+          {
+            "name": "Poly Unsaturated Fat",
+            "amount": 0.04,
+            "unit": "g",
+            "percentOfDailyNeeds": 0.0
+          },
+          {
+            "name": "Protein",
+            "amount": 1.97,
+            "unit": "g",
+            "percentOfDailyNeeds": 93.02
+          },
+          {
+            "name": "Vitamin B2",
+            "amount": 0.03,
+            "unit": "mg",
+            "percentOfDailyNeeds": 31.65
+          },
+          {
+            "name": "Cholesterol",
+            "amount": 0.0,
+            "unit": "mg",
+            "percentOfDailyNeeds": 41.3
+          },
+          {
+            "name": "Selenium",
+            "amount": 0.37,
+            "unit": "µg",
+            "percentOfDailyNeeds": 86.02
+          },
+          {
+            "name": "Vitamin B6",
+            "amount": 0.32,
+            "unit": "mg",
+            "percentOfDailyNeeds": 119.74
+          }
+        ]
+      },
+      {
+        "id": 1002030,
+        "name": "pepper and salt",
+        "amount": 1.0,
+        "unit": "servings",
+        "nutrients": [
+          {
+            "name": "Vitamin B12",
+            "amount": 0.0,
+            "unit": "µg",
+            "percentOfDailyNeeds": 5.87
+          },
+          {
+            "name": "Copper",
+            "amount": 0.0,
+            "unit": "mg",
+            "percentOfDailyNeeds": 30.53
+          },
+          {
+            "name": "Zinc",
+            "amount": 0.0,
+            "unit": "mg",
+            "percentOfDailyNeeds": 17.77
+          },
+          {
+            "name": "Folate",
+            "amount": 0.02,
+            "unit": "µg",
+            "percentOfDailyNeeds": 36.28
+          },
+          {
+            "name": "Phosphorus",
+            "amount": 0.16,
+            "unit": "mg",
+            "percentOfDailyNeeds": 63.11
+          },
+          {
+            "name": "Iron",
+            "amount": 0.01,
+            "unit": "mg",
+            "percentOfDailyNeeds": 23.55
+          },
+          {
+            "name": "Potassium",
+            "amount": 1.33,
+            "unit": "mg",
+            "percentOfDailyNeeds": 67.51
+          },
+          {
+            "name": "Lycopene",
+            "amount": 0.02,
+            "unit": "µg",
+            "percentOfDailyNeeds": 0.0
+          },
+          {
+            "name": "Vitamin C",
+            "amount": 0.0,
+            "unit": "mg",
+            "percentOfDailyNeeds": 181.05
+          },
+          {
+            "name": "Vitamin A",
+            "amount": 0.55,
+            "unit": "IU",
+            "percentOfDailyNeeds": 749.13
+          },
+          {
+            "name": "Vitamin B3",
+            "amount": 0.0,
+            "unit": "mg",
+            "percentOfDailyNeeds": 105.55
+          },
+          {
+            "name": "Carbohydrates",
+            "amount": 0.06,
+            "unit": "g",
+            "percentOfDailyNeeds": 26.06
+          },
+          {
+            "name": "Calcium",
+            "amount": 0.44,
+            "unit": "mg",
+            "percentOfDailyNeeds": 17.42
+          },
+          {
+            "name": "Saturated Fat",
+            "amount": 0.0,
+            "unit": "g",
+            "percentOfDailyNeeds": 41.85
+          },
+          {
+            "name": "Sugar",
+            "amount": 0.0,
+            "unit": "g",
+            "percentOfDailyNeeds": 15.36
+          },
+          {
+            "name": "Fluoride",
+            "amount": 0.03,
+            "unit": "mg",
+            "percentOfDailyNeeds": 0.0
+          },
+          {
+            "name": "Mono Unsaturated Fat",
+            "amount": 0.0,
+            "unit": "g",
+            "percentOfDailyNeeds": 0.0
+          },
+          {
+            "name": "Caffeine",
+            "amount": 0.0,
+            "unit": "mg",
+            "percentOfDailyNeeds": 0.0
+          },
+          {
+            "name": "Sodium",
+            "amount": 0.02,
+            "unit": "mg",
+            "percentOfDailyNeeds": 17.11
+          },
+          {
+            "name": "Alcohol",
+            "amount": 0.0,
+            "unit": "g",
+            "percentOfDailyNeeds": 100.0
+          },
+          {
+            "name": "Fat",
+            "amount": 0.0,
+            "unit": "g",
+            "percentOfDailyNeeds": 37.78
+          },
+          {
+            "name": "Magnesium",
+            "amount": 0.17,
+            "unit": "mg",
+            "percentOfDailyNeeds": 40.68
+          },
+          {
+            "name": "Choline",
+            "amount": 0.01,
+            "unit": "mg",
+            "percentOfDailyNeeds": 0.0
+          },
+          {
+            "name": "Net Carbohydrates",
+            "amount": 0.04,
+            "unit": "g",
+            "percentOfDailyNeeds": 23.76
+          },
+          {
+            "name": "Folic Acid",
+            "amount": 0.0,
+            "unit": "µg",
+            "percentOfDailyNeeds": 0.0
+          },
+          {
+            "name": "Vitamin B5",
+            "amount": 0.0,
+            "unit": "mg",
+            "percentOfDailyNeeds": 56.26
+          },
+          {
+            "name": "Vitamin E",
+            "amount": 0.0,
+            "unit": "mg",
+            "percentOfDailyNeeds": 28.88
+          },
+          {
+            "name": "Vitamin B1",
+            "amount": 0.0,
+            "unit": "mg",
+            "percentOfDailyNeeds": 32.83
+          },
+          {
+            "name": "Vitamin K",
+            "amount": 0.16,
+            "unit": "µg",
+            "percentOfDailyNeeds": 170.31
+          },
+          {
+            "name": "Vitamin D",
+            "amount": 0.0,
+            "unit": "µg",
+            "percentOfDailyNeeds": 1.83
+          },
+          {
+            "name": "Manganese",
+            "amount": 0.01,
+            "unit": "mg",
+            "percentOfDailyNeeds": 59.17
+          },
+          {
+            "name": "Trans Fat",
+            "amount": 0.0,
+            "unit": "g",
+            "percentOfDailyNeeds": 2498.72
+          },
+          {
+            "name": "Calories",
+            "amount": 0.25,
+            "unit": "kcal",
+            "percentOfDailyNeeds": 35.49
+          },
+          {
+            "name": "Fiber",
+            "amount": 0.03,
+            "unit": "g",
+            "percentOfDailyNeeds": 51.43
+          },
+          {
+            "name": "Poly Unsaturated Fat",
+            "amount": 0.0,
+            "unit": "g",
+            "percentOfDailyNeeds": 0.0
+          },
+          {
+            "name": "Protein",
+            "amount": 0.01,
+            "unit": "g",
+            "percentOfDailyNeeds": 93.02
+          },
+          {
+            "name": "Vitamin B2",
+            "amount": 0.0,
+            "unit": "mg",
+            "percentOfDailyNeeds": 31.65
+          },
+          {
+            "name": "Cholesterol",
+            "amount": 0.0,
+            "unit": "mg",
+            "percentOfDailyNeeds": 41.3
+          },
+          {
+            "name": "Selenium",
+            "amount": 0.0,
+            "unit": "µg",
+            "percentOfDailyNeeds": 86.02
+          },
+          {
+            "name": "Vitamin B6",
+            "amount": 0.0,
+            "unit": "mg",
+            "percentOfDailyNeeds": 119.74
+          }
+        ]
+      },
+      {
+        "id": 1055062,
+        "name": "chicken breasts",
+        "amount": 0.38,
+        "unit": "pounds",
+        "nutrients": [
+          {
+            "name": "Vitamin B12",
+            "amount": 0.34,
+            "unit": "µg",
+            "percentOfDailyNeeds": 5.87
+          },
+          {
+            "name": "Copper",
+            "amount": 0.05,
+            "unit": "mg",
+            "percentOfDailyNeeds": 30.53
+          },
+          {
+            "name": "Zinc",
+            "amount": 0.99,
+            "unit": "mg",
+            "percentOfDailyNeeds": 17.77
+          },
+          {
+            "name": "Folate",
+            "amount": 6.8,
+            "unit": "µg",
+            "percentOfDailyNeeds": 36.28
+          },
+          {
+            "name": "Phosphorus",
+            "amount": 357.2,
+            "unit": "mg",
+            "percentOfDailyNeeds": 63.11
+          },
+          {
+            "name": "Iron",
+            "amount": 0.63,
+            "unit": "mg",
+            "percentOfDailyNeeds": 23.55
+          },
+          {
+            "name": "Potassium",
+            "amount": 629.36,
+            "unit": "mg",
+            "percentOfDailyNeeds": 67.51
+          },
+          {
+            "name": "Lycopene",
+            "amount": 0.0,
+            "unit": "µg",
+            "percentOfDailyNeeds": 0.0
+          },
+          {
+            "name": "Vitamin C",
+            "amount": 2.04,
+            "unit": "mg",
+            "percentOfDailyNeeds": 181.05
+          },
+          {
+            "name": "Vitamin A",
+            "amount": 51.03,
+            "unit": "IU",
+            "percentOfDailyNeeds": 749.13
+          },
+          {
+            "name": "Vitamin B3",
+            "amount": 17.74,
+            "unit": "mg",
+            "percentOfDailyNeeds": 105.55
+          },
+          {
+            "name": "Carbohydrates",
+            "amount": 0.0,
+            "unit": "g",
+            "percentOfDailyNeeds": 26.06
+          },
+          {
+            "name": "Calcium",
+            "amount": 8.5,
+            "unit": "mg",
+            "percentOfDailyNeeds": 17.42
+          },
+          {
+            "name": "Saturated Fat",
+            "amount": 0.96,
+            "unit": "g",
+            "percentOfDailyNeeds": 41.85
+          },
+          {
+            "name": "Sugar",
+            "amount": 0.0,
+            "unit": "g",
+            "percentOfDailyNeeds": 15.36
+          },
+          {
+            "name": "Mono Unsaturated Fat",
+            "amount": 1.3,
+            "unit": "g",
+            "percentOfDailyNeeds": 0.0
+          },
+          {
+            "name": "Caffeine",
+            "amount": 0.0,
+            "unit": "mg",
+            "percentOfDailyNeeds": 0.0
+          },
+          {
+            "name": "Sodium",
+            "amount": 197.31,
+            "unit": "mg",
+            "percentOfDailyNeeds": 17.11
+          },
+          {
+            "name": "Alcohol",
+            "amount": 0.0,
+            "unit": "g",
+            "percentOfDailyNeeds": 100.0
+          },
+          {
+            "name": "Fat",
+            "amount": 4.41,
+            "unit": "g",
+            "percentOfDailyNeeds": 37.78
+          },
+          {
+            "name": "Magnesium",
+            "amount": 44.23,
+            "unit": "mg",
+            "percentOfDailyNeeds": 40.68
+          },
+          {
+            "name": "Choline",
+            "amount": 124.85,
+            "unit": "mg",
+            "percentOfDailyNeeds": 0.0
+          },
+          {
+            "name": "Net Carbohydrates",
+            "amount": 0.0,
+            "unit": "g",
+            "percentOfDailyNeeds": 23.76
+          },
+          {
+            "name": "Folic Acid",
+            "amount": 0.0,
+            "unit": "µg",
+            "percentOfDailyNeeds": 0.0
+          },
+          {
+            "name": "Vitamin B5",
+            "amount": 2.42,
+            "unit": "mg",
+            "percentOfDailyNeeds": 56.26
+          },
+          {
+            "name": "Vitamin E",
+            "amount": 0.32,
+            "unit": "mg",
+            "percentOfDailyNeeds": 28.88
+          },
+          {
+            "name": "Vitamin B1",
+            "amount": 0.11,
+            "unit": "mg",
+            "percentOfDailyNeeds": 32.83
+          },
+          {
+            "name": "Vitamin K",
+            "amount": 0.34,
+            "unit": "µg",
+            "percentOfDailyNeeds": 170.31
+          },
+          {
+            "name": "Vitamin D",
+            "amount": 0.17,
+            "unit": "µg",
+            "percentOfDailyNeeds": 1.83
+          },
+          {
+            "name": "Manganese",
+            "amount": 0.03,
+            "unit": "mg",
+            "percentOfDailyNeeds": 59.17
+          },
+          {
+            "name": "Trans Fat",
+            "amount": 0.02,
+            "unit": "g",
+            "percentOfDailyNeeds": 2498.72
+          },
+          {
+            "name": "Calories",
+            "amount": 193.91,
+            "unit": "kcal",
+            "percentOfDailyNeeds": 35.49
+          },
+          {
+            "name": "Fiber",
+            "amount": 0.0,
+            "unit": "g",
+            "percentOfDailyNeeds": 51.43
+          },
+          {
+            "name": "Poly Unsaturated Fat",
+            "amount": 0.68,
+            "unit": "g",
+            "percentOfDailyNeeds": 0.0
+          },
+          {
+            "name": "Protein",
+            "amount": 36.11,
+            "unit": "g",
+            "percentOfDailyNeeds": 93.02
+          },
+          {
+            "name": "Vitamin B2",
+            "amount": 0.17,
+            "unit": "mg",
+            "percentOfDailyNeeds": 31.65
+          },
+          {
+            "name": "Cholesterol",
+            "amount": 108.86,
+            "unit": "mg",
+            "percentOfDailyNeeds": 41.3
+          },
+          {
+            "name": "Selenium",
+            "amount": 54.43,
+            "unit": "µg",
+            "percentOfDailyNeeds": 86.02
+          },
+          {
+            "name": "Vitamin B6",
+            "amount": 1.27,
+            "unit": "mg",
+            "percentOfDailyNeeds": 119.74
+          }
+        ]
+      },
+      {
+        "id": 11507,
+        "name": "sweet potatoes",
+        "amount": 0.75,
+        "unit": "large",
+        "nutrients": [
+          {
+            "name": "Vitamin B12",
+            "amount": 0.0,
+            "unit": "µg",
+            "percentOfDailyNeeds": 5.87
+          },
+          {
+            "name": "Copper",
+            "amount": 0.39,
+            "unit": "mg",
+            "percentOfDailyNeeds": 30.53
+          },
+          {
+            "name": "Zinc",
+            "amount": 0.76,
+            "unit": "mg",
+            "percentOfDailyNeeds": 17.77
+          },
+          {
+            "name": "Folate",
+            "amount": 28.05,
+            "unit": "µg",
+            "percentOfDailyNeeds": 36.28
+          },
+          {
+            "name": "Phosphorus",
+            "amount": 119.85,
+            "unit": "mg",
+            "percentOfDailyNeeds": 63.11
+          },
+          {
+            "name": "Iron",
+            "amount": 1.56,
+            "unit": "mg",
+            "percentOfDailyNeeds": 23.55
+          },
+          {
+            "name": "Potassium",
+            "amount": 859.35,
+            "unit": "mg",
+            "percentOfDailyNeeds": 67.51
+          },
+          {
+            "name": "Lycopene",
+            "amount": 0.0,
+            "unit": "µg",
+            "percentOfDailyNeeds": 0.0
+          },
+          {
+            "name": "Vitamin C",
+            "amount": 6.12,
+            "unit": "mg",
+            "percentOfDailyNeeds": 181.05
+          },
+          {
+            "name": "Vitamin A",
+            "amount": 36176.85,
+            "unit": "IU",
+            "percentOfDailyNeeds": 749.13
+          },
+          {
+            "name": "Vitamin B3",
+            "amount": 1.42,
+            "unit": "mg",
+            "percentOfDailyNeeds": 105.55
+          },
+          {
+            "name": "Carbohydrates",
+            "amount": 51.31,
+            "unit": "g",
+            "percentOfDailyNeeds": 26.06
+          },
+          {
+            "name": "Calcium",
+            "amount": 76.5,
+            "unit": "mg",
+            "percentOfDailyNeeds": 17.42
+          },
+          {
+            "name": "Saturated Fat",
+            "amount": 0.05,
+            "unit": "g",
+            "percentOfDailyNeeds": 41.85
+          },
+          {
+            "name": "Sugar",
+            "amount": 10.66,
+            "unit": "g",
+            "percentOfDailyNeeds": 15.36
+          },
+          {
+            "name": "Mono Unsaturated Fat",
+            "amount": 0.0,
+            "unit": "g",
+            "percentOfDailyNeeds": 0.0
+          },
+          {
+            "name": "Caffeine",
+            "amount": 0.0,
+            "unit": "mg",
+            "percentOfDailyNeeds": 0.0
+          },
+          {
+            "name": "Sodium",
+            "amount": 140.25,
+            "unit": "mg",
+            "percentOfDailyNeeds": 17.11
+          },
+          {
+            "name": "Alcohol",
+            "amount": 0.0,
+            "unit": "g",
+            "percentOfDailyNeeds": 100.0
+          },
+          {
+            "name": "Fat",
+            "amount": 0.13,
+            "unit": "g",
+            "percentOfDailyNeeds": 37.78
+          },
+          {
+            "name": "Magnesium",
+            "amount": 63.75,
+            "unit": "mg",
+            "percentOfDailyNeeds": 40.68
+          },
+          {
+            "name": "Choline",
+            "amount": 31.36,
+            "unit": "mg",
+            "percentOfDailyNeeds": 0.0
+          },
+          {
+            "name": "Net Carbohydrates",
+            "amount": 43.66,
+            "unit": "g",
+            "percentOfDailyNeeds": 23.76
+          },
+          {
+            "name": "Folic Acid",
+            "amount": 0.0,
+            "unit": "µg",
+            "percentOfDailyNeeds": 0.0
+          },
+          {
+            "name": "Vitamin B5",
+            "amount": 2.04,
+            "unit": "mg",
+            "percentOfDailyNeeds": 56.26
+          },
+          {
+            "name": "Vitamin E",
+            "amount": 0.66,
+            "unit": "mg",
+            "percentOfDailyNeeds": 28.88
+          },
+          {
+            "name": "Vitamin B1",
+            "amount": 0.2,
+            "unit": "mg",
+            "percentOfDailyNeeds": 32.83
+          },
+          {
+            "name": "Vitamin K",
+            "amount": 4.59,
+            "unit": "µg",
+            "percentOfDailyNeeds": 170.31
+          },
+          {
+            "name": "Manganese",
+            "amount": 0.66,
+            "unit": "mg",
+            "percentOfDailyNeeds": 59.17
+          },
+          {
+            "name": "Vitamin D",
+            "amount": 0.0,
+            "unit": "µg",
+            "percentOfDailyNeeds": 1.83
+          },
+          {
+            "name": "Calories",
+            "amount": 219.3,
+            "unit": "kcal",
+            "percentOfDailyNeeds": 35.49
+          },
+          {
+            "name": "Fiber",
+            "amount": 7.65,
+            "unit": "g",
+            "percentOfDailyNeeds": 51.43
+          },
+          {
+            "name": "Poly Unsaturated Fat",
+            "amount": 0.04,
+            "unit": "g",
+            "percentOfDailyNeeds": 0.0
+          },
+          {
+            "name": "Protein",
+            "amount": 4.0,
+            "unit": "g",
+            "percentOfDailyNeeds": 93.02
+          },
+          {
+            "name": "Vitamin B2",
+            "amount": 0.16,
+            "unit": "mg",
+            "percentOfDailyNeeds": 31.65
+          },
+          {
+            "name": "Cholesterol",
+            "amount": 0.0,
+            "unit": "mg",
+            "percentOfDailyNeeds": 41.3
+          },
+          {
+            "name": "Selenium",
+            "amount": 1.53,
+            "unit": "µg",
+            "percentOfDailyNeeds": 86.02
+          },
+          {
+            "name": "Vitamin B6",
+            "amount": 0.53,
+            "unit": "mg",
+            "percentOfDailyNeeds": 119.74
+          }
+        ]
+      },
+      {
+        "id": 1145,
+        "name": "butter",
+        "amount": 0.5,
+        "unit": "tablespoons",
+        "nutrients": [
+          {
+            "name": "Vitamin B12",
+            "amount": 0.01,
+            "unit": "µg",
+            "percentOfDailyNeeds": 5.87
+          },
+          {
+            "name": "Copper",
+            "amount": 0.0,
+            "unit": "mg",
+            "percentOfDailyNeeds": 30.53
+          },
+          {
+            "name": "Zinc",
+            "amount": 0.01,
+            "unit": "mg",
+            "percentOfDailyNeeds": 17.77
+          },
+          {
+            "name": "Folate",
+            "amount": 0.21,
+            "unit": "µg",
+            "percentOfDailyNeeds": 36.28
+          },
+          {
+            "name": "Phosphorus",
+            "amount": 1.68,
+            "unit": "mg",
+            "percentOfDailyNeeds": 63.11
+          },
+          {
+            "name": "Iron",
+            "amount": 0.0,
+            "unit": "mg",
+            "percentOfDailyNeeds": 23.55
+          },
+          {
+            "name": "Potassium",
+            "amount": 1.68,
+            "unit": "mg",
+            "percentOfDailyNeeds": 67.51
+          },
+          {
+            "name": "Lycopene",
+            "amount": 0.0,
+            "unit": "µg",
+            "percentOfDailyNeeds": 0.0
+          },
+          {
+            "name": "Vitamin C",
+            "amount": 0.0,
+            "unit": "mg",
+            "percentOfDailyNeeds": 181.05
+          },
+          {
+            "name": "Vitamin A",
+            "amount": 174.93,
+            "unit": "IU",
+            "percentOfDailyNeeds": 749.13
+          },
+          {
+            "name": "Vitamin B3",
+            "amount": 0.0,
+            "unit": "mg",
+            "percentOfDailyNeeds": 105.55
+          },
+          {
+            "name": "Carbohydrates",
+            "amount": 0.0,
+            "unit": "g",
+            "percentOfDailyNeeds": 26.06
+          },
+          {
+            "name": "Calcium",
+            "amount": 1.68,
+            "unit": "mg",
+            "percentOfDailyNeeds": 17.42
+          },
+          {
+            "name": "Saturated Fat",
+            "amount": 3.6,
+            "unit": "g",
+            "percentOfDailyNeeds": 41.85
+          },
+          {
+            "name": "Sugar",
+            "amount": 0.0,
+            "unit": "g",
+            "percentOfDailyNeeds": 15.36
+          },
+          {
+            "name": "Fluoride",
+            "amount": 0.2,
+            "unit": "mg",
+            "percentOfDailyNeeds": 0.0
+          },
+          {
+            "name": "Mono Unsaturated Fat",
+            "amount": 1.47,
+            "unit": "g",
+            "percentOfDailyNeeds": 0.0
+          },
+          {
+            "name": "Caffeine",
+            "amount": 0.0,
+            "unit": "mg",
+            "percentOfDailyNeeds": 0.0
+          },
+          {
+            "name": "Sodium",
+            "amount": 0.77,
+            "unit": "mg",
+            "percentOfDailyNeeds": 17.11
+          },
+          {
+            "name": "Alcohol",
+            "amount": 0.0,
+            "unit": "g",
+            "percentOfDailyNeeds": 100.0
+          },
+          {
+            "name": "Fat",
+            "amount": 5.68,
+            "unit": "g",
+            "percentOfDailyNeeds": 37.78
+          },
+          {
+            "name": "Magnesium",
+            "amount": 0.14,
+            "unit": "mg",
+            "percentOfDailyNeeds": 40.68
+          },
+          {
+            "name": "Choline",
+            "amount": 1.32,
+            "unit": "mg",
+            "percentOfDailyNeeds": 0.0
+          },
+          {
+            "name": "Net Carbohydrates",
+            "amount": 0.0,
+            "unit": "g",
+            "percentOfDailyNeeds": 23.76
+          },
+          {
+            "name": "Folic Acid",
+            "amount": 0.0,
+            "unit": "µg",
+            "percentOfDailyNeeds": 0.0
+          },
+          {
+            "name": "Vitamin B5",
+            "amount": 0.01,
+            "unit": "mg",
+            "percentOfDailyNeeds": 56.26
+          },
+          {
+            "name": "Vitamin E",
+            "amount": 0.16,
+            "unit": "mg",
+            "percentOfDailyNeeds": 28.88
+          },
+          {
+            "name": "Vitamin B1",
+            "amount": 0.0,
+            "unit": "mg",
+            "percentOfDailyNeeds": 32.83
+          },
+          {
+            "name": "Vitamin K",
+            "amount": 0.49,
+            "unit": "µg",
+            "percentOfDailyNeeds": 170.31
+          },
+          {
+            "name": "Vitamin D",
+            "amount": 0.1,
+            "unit": "µg",
+            "percentOfDailyNeeds": 1.83
+          },
+          {
+            "name": "Manganese",
+            "amount": 0.0,
+            "unit": "mg",
+            "percentOfDailyNeeds": 59.17
+          },
+          {
+            "name": "Trans Fat",
+            "amount": 0.23,
+            "unit": "g",
+            "percentOfDailyNeeds": 2498.72
+          },
+          {
+            "name": "Calories",
+            "amount": 50.19,
+            "unit": "kcal",
+            "percentOfDailyNeeds": 35.49
+          },
+          {
+            "name": "Fiber",
+            "amount": 0.0,
+            "unit": "g",
+            "percentOfDailyNeeds": 51.43
+          },
+          {
+            "name": "Poly Unsaturated Fat",
+            "amount": 0.21,
+            "unit": "g",
+            "percentOfDailyNeeds": 0.0
+          },
+          {
+            "name": "Protein",
+            "amount": 0.06,
+            "unit": "g",
+            "percentOfDailyNeeds": 93.02
+          },
+          {
+            "name": "Vitamin B2",
+            "amount": 0.0,
+            "unit": "mg",
+            "percentOfDailyNeeds": 31.65
+          },
+          {
+            "name": "Cholesterol",
+            "amount": 15.05,
+            "unit": "mg",
+            "percentOfDailyNeeds": 41.3
+          },
+          {
+            "name": "Selenium",
+            "amount": 0.07,
+            "unit": "µg",
+            "percentOfDailyNeeds": 86.02
+          },
+          {
+            "name": "Vitamin B6",
+            "amount": 0.0,
+            "unit": "mg",
+            "percentOfDailyNeeds": 119.74
+          }
+        ]
+      }
+    ],
+    "caloricBreakdown": {
+      "percentProtein": 25.84,
+      "percentFat": 30.71,
+      "percentCarbs": 43.45
+    },
+    "weightPerServing": {
+      "amount": 692,
+      "unit": "g"
+    }
+  },
+  "summary": "Herb chicken with sweet potato mash and sautéed broccoli might be a good recipe to expand your main course recipe box. One portion of this dish contains roughly <b>47g of protein</b>, <b>25g of fat</b>, and a total of <b>710 calories</b>. For <b>$3.13 per serving</b>, this recipe <b>covers 50%</b> of your daily requirements of vitamins and minerals. This recipe serves 4. 9 people have made this recipe and would make it again. Head to the store and pick up broccoli, butter, pepper and salt, and a few other things to make it today. It is a good option if you're following a <b>gluten free</b> diet. It is brought to you by Foodista. From preparation to the plate, this recipe takes around <b>45 minutes</b>. Taking all factors into account, this recipe <b>earns a spoonacular score of 95%</b>, which is awesome. Try <a href=\"https://spoonacular.com/recipes/herb-chicken-with-sweet-potato-mash-and-sauted-broccoli-1263701\">Herb chicken with sweet potato mash and sautéed broccoli</a>, <a href=\"https://spoonacular.com/recipes/herb-chicken-with-sweet-potato-mash-and-sauted-broccoli-1516743\">Herb chicken with sweet potato mash and sautéed broccoli</a>, and <a href=\"https://spoonacular.com/recipes/herb-chicken-with-sweet-potato-mash-and-sauted-broccoli-1337501\">Herb chicken with sweet potato mash and sautéed broccoli</a> for similar recipes.",
+  "cuisines": [],
+  "dishTypes": [
+    "lunch",
+    "main course",
+    "main dish",
+    "dinner"
+  ],
+  "diets": [
+    "gluten free"
+  ],
+  "occasions": [],
+  "instructions": "<ol><li> Preheat the oven to 350F (180C) or 320F (160C) for convection oven and cook the chicken according to the pack instructions.</li><li> About 15 minutes before the end of the chicken cooking time, place the diced potato into boiling water for 5 minutes, then add the sweet potato and cook until the potatoes are tender. Roughly mash, adding butter, salt, and pepper to taste, then mash thoroughly.</li><li> Heat the oil in a pan and quickly saut the broccoli until tender. Cover to keep warm.</li><li> Remove the chicken from the oven, leave to cool for a minute then cut the bag open and gently tip the contents into a dish.</li><li> Slice the chicken breasts into chunky pieces on a board, keeping the chicken breast shape together.</li><li> Serve the mash potato topped with the chicken and remaining sauce with a side of broccoli.</li></ol>",
+  "analyzedInstructions": [
+    {
+      "name": "",
+      "steps": [
+        {
+          "number": 1,
+          "step": "Preheat the oven to 350F (180C) or 320F (160C) for convection oven and cook the chicken according to the pack instructions. About 15 minutes before the end of the chicken cooking time, place the diced potato into boiling water for 5 minutes, then add the sweet potato and cook until the potatoes are tender. Roughly mash, adding butter, salt, and pepper to taste, then mash thoroughly.",
+          "ingredients": [
+            {
+              "id": 11507,
+              "name": "sweet potato",
+              "localizedName": "sweet potato",
+              "image": "sweet-potato.png"
+            },
+            {
+              "id": 11352,
+              "name": "potato",
+              "localizedName": "potato",
+              "image": "potatoes-yukon-gold.png"
+            },
+            {
+              "id": 0,
+              "name": "chicken",
+              "localizedName": "chicken",
+              "image": "https://spoonacular.com/cdn/ingredients_100x100/whole-chicken.jpg"
+            },
+            {
+              "id": 1001,
+              "name": "butter",
+              "localizedName": "butter",
+              "image": "butter-sliced.jpg"
+            },
+            {
+              "id": 1002030,
+              "name": "pepper",
+              "localizedName": "pepper",
+              "image": "pepper.jpg"
+            },
+            {
+              "id": 14412,
+              "name": "water",
+              "localizedName": "water",
+              "image": "water.png"
+            },
+            {
+              "id": 2047,
+              "name": "salt",
+              "localizedName": "salt",
+              "image": "salt.jpg"
+            }
+          ],
+          "equipment": [
+            {
+              "id": 404784,
+              "name": "oven",
+              "localizedName": "oven",
+              "image": "https://spoonacular.com/cdn/equipment_100x100/oven.jpg",
+              "temperature": {
+                "number": 350.0,
+                "unit": "Fahrenheit"
+              }
+            }
+          ],
+          "length": {
+            "number": 20,
+            "unit": "minutes"
+          }
+        },
+        {
+          "number": 2,
+          "step": "Heat the oil in a pan and quickly saut the broccoli until tender. Cover to keep warm.",
+          "ingredients": [
+            {
+              "id": 11090,
+              "name": "broccoli",
+              "localizedName": "broccoli",
+              "image": "broccoli.jpg"
+            },
+            {
+              "id": 4582,
+              "name": "cooking oil",
+              "localizedName": "cooking oil",
+              "image": "vegetable-oil.jpg"
+            }
+          ],
+          "equipment": [
+            {
+              "id": 404645,
+              "name": "frying pan",
+              "localizedName": "frying pan",
+              "image": "https://spoonacular.com/cdn/equipment_100x100/pan.png"
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "step": "Remove the chicken from the oven, leave to cool for a minute then cut the bag open and gently tip the contents into a dish. Slice the chicken breasts into chunky pieces on a board, keeping the chicken breast shape together.",
+          "ingredients": [
+            {
+              "id": 5062,
+              "name": "chicken breast",
+              "localizedName": "chicken breast",
+              "image": "chicken-breasts.png"
+            },
+            {
+              "id": 0,
+              "name": "chicken",
+              "localizedName": "chicken",
+              "image": "https://spoonacular.com/cdn/ingredients_100x100/whole-chicken.jpg"
+            }
+          ],
+          "equipment": [
+            {
+              "id": 404784,
+              "name": "oven",
+              "localizedName": "oven",
+              "image": "https://spoonacular.com/cdn/equipment_100x100/oven.jpg"
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "step": "Serve the mash potato topped with the chicken and remaining sauce with a side of broccoli.",
+          "ingredients": [
+            {
+              "id": 11090,
+              "name": "broccoli",
+              "localizedName": "broccoli",
+              "image": "broccoli.jpg"
+            },
+            {
+              "id": 0,
+              "name": "chicken",
+              "localizedName": "chicken",
+              "image": "https://spoonacular.com/cdn/ingredients_100x100/whole-chicken.jpg"
+            },
+            {
+              "id": 11352,
+              "name": "potato",
+              "localizedName": "potato",
+              "image": "potatoes-yukon-gold.png"
+            },
+            {
+              "id": 0,
+              "name": "sauce",
+              "localizedName": "sauce",
+              "image": ""
+            }
+          ],
+          "equipment": []
+        }
+      ]
+    }
+  ],
+  "spoonacularScore": 95.91471862792969,
+  "spoonacularSourceUrl": "https://spoonacular.com/herb-chicken-with-sweet-potato-mash-and-sauted-broccoli-646651"
+}

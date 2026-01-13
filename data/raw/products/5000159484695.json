@@ -1,0 +1,21 @@
+{
+  "code_barres": "5000159484695",
+  "nom": "Twix glacé x6",
+  "nom_generique": "Crème glacée caramel (9.9%) et éclats de biscuit (4.6%) enrobage cacao (32%)",
+  "marque": "Twix",
+  "brands_tags": "twix",
+  "image": "https://images.openfoodfacts.org/images/products/500/015/948/4695/front_fr.85.400.jpg",
+  "score_nutritionnel": "e",
+  "poids_unite": "205.2 g",
+  "emballage": "Plastique, Carton, Surgelé, Green Dot",
+  "categories": "en:snacks,en:desserts,en:sweet-snacks,en:frozen-foods,en:frozen-desserts,en:bars,en:ice-creams-and-sorbets,en:ice-creams,en:frozen-bars",
+  "pays_origine": "",
+  "fabricant": "France",
+  "pays_commercialisation": "en:belgium,en:denmark,en:finland,en:france,en:germany,en:netherlands,en:norway,en:romania,en:sweden,en:switzerland",
+  "distributeur": "Franprix,Magasins U,K-market, carrefour.fr",
+  "source": "https://world.openfoodfacts.org/product/5000159484695",
+  "protides": 2.78,
+  "glucides": 34.8,
+  "lipides": 14.6,
+  "calories": 281
+}

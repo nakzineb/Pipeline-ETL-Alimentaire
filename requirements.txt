@@ -1,0 +1,9 @@
+requests==2.32.3
+python-dotenv==1.0.1
+pandas==2.2.3
+psycopg[binary]
+
+requests
+psycopg2-binary
+python-dotenv
+pandas

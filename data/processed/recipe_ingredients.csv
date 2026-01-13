@@ -1,0 +1,540 @@
+recipe_id,ingredient_id,amount,unit,original,aisle,consistency
+1096017,5062,4.0,,4 chicken breasts,Meat,SOLID
+1096017,10511297,4.0,servings,fresh chopped parsley,Produce,SOLID
+1096017,20041,2.0,cups,2 cups cooked brown rice,Pasta and Rice,SOLID
+1096017,16018,1.0,can,"1 can of black beans, rinsed & drained",Canned and Jarred,SOLID
+1096017,11177,1.0,can,1 can of corn,Produce,SOLID
+1096017,11529,2.0,,2 diced fresh tomato,Produce,SOLID
+1096017,9037,2.0,,"2 avocado, diced",Produce,SOLID
+1096017,9159,2.0,,2 fresh limes,Produce,SOLID
+1096017,6164,1.0,cup,1 cup salsa,Pasta and Rice,SOLID
+1096017,4053,4.0,servings,olive oil,"Oil, Vinegar, Salad Dressing",LIQUID
+1096017,1102047,4.0,servings,salt & pepper,Spices and Seasonings,SOLID
+1096021,18363,16.0,,16 corn tortillas,Pasta and Rice,SOLID
+1096021,5062,1.25,lb,1 1/4 lb boneless chicken breast,Meat,SOLID
+1096021,4582,2.0,cups,"2 cups cooking oil, for frying","Oil, Vinegar, Salad Dressing",LIQUID
+1096021,93772,0.25,cup,1/4 cup Mexican cream,"Milk, Eggs, Other Dairy",SOLID
+1096021,1228,3.0,ounces,3 ounces shredded queso fresco to garnish,Cheese,SOLID
+1096021,9037,2.0,,2 very ripe avocados,Produce,SOLID
+1096021,11954,3.0,small,3 small tomatillos,Produce,SOLID
+1096021,11165,6.0,sprigs,6 sprigs of cilantro,Spices and Seasonings,SOLID
+1096021,10611282,0.25,,1/4 white onion,Produce,SOLID
+1096021,11215,1.0,clove,1 clove garlic,Produce,SOLID
+1096021,9160,2.0,,Juice of 2 limes,Produce,LIQUID
+1096021,2047,1.0,tsp,1 tsp. salt,Spices and Seasonings,SOLID
+1096060,5332,4.0,lb,4 lb ground chicken,Meat,SOLID
+1096060,11955,2.0,Tbs,2 – 3 tbs. sun dried tomatoes – chopped,Canned and Jarred,SOLID
+1096060,11215,2.0,cloves,2 cloves garlic – chopped,Produce,SOLID
+1096060,9150,1.0,,1 lemon,Produce,SOLID
+1096060,11165,0.25,cup,¼ cup cilantro – chopped,Spices and Seasonings,SOLID
+1096060,2047,1.0,tsp,1 tsp. salt,Spices and Seasonings,SOLID
+1096060,1002030,1.0,tsp,1 tsp. black pepper,Spices and Seasonings,SOLID
+1096060,1032,0.5,cup,½ cup grated Parmesan cheese,Cheese,SOLID
+1096060,11291,1.0,,1 scallion – chopped,Produce,SOLID
+1096060,4053,1.0,Tbs,1 tbs. olive oil,"Oil, Vinegar, Salad Dressing",LIQUID
+1096060,2028,1.0,tsp,1 tsp. paprika,Spices and Seasonings,SOLID
+1096060,1022020,1.0,tsp,1 tsp. garlic powder,Spices and Seasonings,SOLID
+1096060,2009,1.0,tsp,1 tsp. chili powder,Spices and Seasonings,SOLID
+1096060,2027,1.0,tsp,1 tsp. ground oregano,Produce,SOLID
+1096060,1012014,1.0,tsp,1 tsp. ground cumin,Spices and Seasonings,SOLID
+1096060,11252,4.0,servings,lettuce,Produce,SOLID
+1096060,11529,4.0,servings,tomato,Produce,SOLID
+1096060,11206,4.0,servings,cucumber,Produce,SOLID
+1096060,2046,2.0,tablespoons,2 – 3 tablespoons smooth mustard – your favorite,Condiments,LIQUID
+1096060,2069,2.0,tablespoons,2 tablespoons balsamic vinegar,"Oil, Vinegar, Salad Dressing",LIQUID
+1096060,19296,2.0,tablespoons,2 – 3 tablespoons honey,"Nut butters, Jams, and Honey",LIQUID
+1096060,2047,0.25,tsp,¼ tsp. salt,Spices and Seasonings,SOLID
+1096060,1002030,0.25,tsp,¼ tsp. black pepper,Spices and Seasonings,SOLID
+1096242,5096,6.0,,6 boneless skinless chicken thighs,Meat,SOLID
+1096242,10123,80.0,g,80gm pancetta or bacon lardons,Meat,SOLID
+1096242,4053,2.0,tbsp,2 tbsp butter and olive oil for cooking,"Oil, Vinegar, Salad Dressing",LIQUID
+1096242,11282,4.0,servings,"I medium onion, chopped",Produce,SOLID
+1096242,11215,3.0,cloves,3 cloves garlic,Produce,SOLID
+1096242,11298,2.0,large,"2 large parsnips, chopped",Produce,SOLID
+1096242,11352,1.0,large,"1 large potato, chopped",Produce,SOLID
+1096242,14106,200.0,ml,200ml white wine,Alcoholic Beverages,LIQUID
+1096242,6172,900.0,ml,900ml chicken stock,Canned and Jarred,LIQUID
+1096242,11246,2.0,,"2 leeks, white part only, sliced",Produce,SOLID
+1096242,9291,75.0,g,"75gm prunes, halved",Dried Fruits,SOLID
+1096242,1032046,1.0,tbsp,1 tbsp dijon mustard,Condiments,LIQUID
+1096242,2042,1.0,tbsp,1tbsp fresh thyme (or 1 tsp dried thyme),Spices and Seasonings,SOLID
+1096242,2063,1.0,,1 twig fresh rosemary (or 1 tsp dried rosemary),Produce,SOLID
+1096242,2038,1.0,tsp,1 tsp dried sage,Spices and Seasonings,SOLID
+1096242,18079,4.0,servings,Fresh breadcrumbs,Pasta and Rice,SOLID
+1096242,1033,4.0,servings,Parmesan cheese,Cheese,SOLID
+1096242,1102047,4.0,servings,Salt & pepper,Spices and Seasonings,SOLID
+1096242,11297,4.0,servings,Chopped parsley and tarragon,Produce,SOLID
+631868,18334,15.0,ounces,1 package (15 ounces) refrigerated pie crust (2 crusts),Refrigerated,SOLID
+631868,6999,10.5,ounces,1 can (10 1/2 ounces) Campbell's Chicken Gravy,Canned and Jarred,SOLID
+631868,11583,3.0,cups,3 cups cooked cut-up vegetables *,Frozen,SOLID
+631868,5062,9.0,,"2 ounces cans (4.5 each) Swanson Premium White Chunk Chicken Breast in Water, drained",Meat,SOLID
+633132,9037,2.0,,2 Avocados,Produce,SOLID
+633132,10311529,10.0,g,"10g Cherry tomatoes, cut to half or quarter",Produce,SOLID
+633132,1034053,50.0,ml,50ml Extra virgin olive oil,"Oil, Vinegar, Salad Dressing",LIQUID
+633132,9159,2.0,,2-3 Limes or add to taste,Produce,SOLID
+633132,4025,2.0,servings,Mayonnaise,Condiments,LIQUID
+633132,1002030,1.0,dash,a dash of black pepper,Spices and Seasonings,SOLID
+633132,21052,100.0,g,"100g Mixed salad, roughly shredded",Produce,SOLID
+633132,1055062,150.0,g,150-200g boneless skinless Chicken breast,Meat,SOLID
+633624,1230,0.25,cup,1/4 cup buttermilk,"Milk, Eggs, Other Dairy",SOLID
+633624,1230,1.5,cups,1 1/2 cups buttermilk,"Milk, Eggs, Other Dairy",SOLID
+633624,11135,2.0,heads,2 heads of cauliflower,Produce,SOLID
+633624,11135,6.0,servings,Cauliflower Mash,Produce,SOLID
+633624,2031,0.5,teaspoon,1/2 teaspoon cayenne pepper,Spices and Seasonings,SOLID
+633624,5006,6.0,servings,Chicken (Baked chicken recipe adapted from Epicurious.com),Meat,SOLID
+633624,1032046,3.0,tablespoons,3 tablespoons Dijon mustard,Condiments,LIQUID
+633624,1002024,1.5,teaspoons,1 1/2 teaspoons dry mustard,Spices and Seasonings,SOLID
+633624,20081,6.0,tablespoons,6 tablespoons flour,Baking,SOLID
+633624,10211215,2.0,,"2 garlic cloves, pressed",Produce,SOLID
+633624,9152,2.0,tablespoons,2 tablespoons fresh lemon juice,Produce,LIQUID
+633624,9156,2.0,teaspoons,2 teaspoons lemon peel,Produce,SOLID
+633624,1179,0.25,cup,1/4 cup low fat sour cream,"Milk, Eggs, Other Dairy",SOLID
+633624,10018079,1.5,cups,1 1/2 cups whole wheat panko,Baking,SOLID
+633624,2028,1.0,teaspoon,1 teaspoon Paprika,Spices and Seasonings,SOLID
+633624,1032,0.5,cup,1/2 cup grated Parmesan cheese,Cheese,SOLID
+633624,1036,0.25,cup,1/4 cup low fat ricotta,Cheese,SOLID
+633624,1102047,6.0,servings,Salt and pepper,Spices and Seasonings,SOLID
+633624,1055062,2.0,pounds,"2 pounds boneless, skinless chicken breast",Meat,SOLID
+633624,2049,1.0,tablespoon,1 tablespoon minced thyme,Produce,SOLID
+637897,11457,3.0,cups,"3 cups of baby spinach, cut into thin strips",Produce,SOLID
+637897,2004,1.0,,1 bay leaf,Spices and Seasonings,SOLID
+637897,1002030,6.0,servings,freshly ground black pepper,Spices and Seasonings,SOLID
+637897,11693,28.0,ounce,1 can (28- ounce) of crushed tomatoes,Canned and Jarred,SOLID
+637897,6172,4.0,cups,4 cups of Chicken Stock,Canned and Jarred,LIQUID
+637897,2009,2.0,teaspoons,2 teaspoons of chili powder,Spices and Seasonings,SOLID
+637897,16056,2.0,cups,"2 cups of chickpeas (preferably, dried beans that have been soaked/cooked)",Canned and Jarred,SOLID
+637897,11215,2.0,tablespoons,"2 tablespoons garlic, chopped",Produce,SOLID
+637897,5332,1.0,pound,1 pound of ground chicken,Meat,SOLID
+637897,1012010,1.0,teaspoon,1 teaspoon ground cinnamon,Spices and Seasonings,SOLID
+637897,1012014,1.0,teaspoon,1 teaspoon ground cumin,Spices and Seasonings,SOLID
+637897,1082047,6.0,servings,kosher salt,Spices and Seasonings,SOLID
+637897,4053,2.0,tablespoons,2 tablespoons of olive oil,"Oil, Vinegar, Salad Dressing",LIQUID
+637897,11282,1.0,large,"1 large onion, chopped",Produce,SOLID
+637897,10920420,1.0,cup,1 cup of whole-wheat orzo pasta,Pasta and Rice,SOLID
+637897,2028,1.0,teaspoon,1 teaspoon of paprika,Spices and Seasonings,SOLID
+637897,19335,1.0,teaspoon,1 teaspoon of sugar,Baking,SOLID
+637919,11090,1.75,lbs,"1 inch large head of broccoli (about 1 ¾ lbs), cut into 1- 2 florets",Produce,SOLID
+637919,10211215,6.0,,"6 garlic cloves, sliced thinly",Produce,SOLID
+637919,1159,4.0,ounces,"4 ounces of goat cheese, crumbled",Cheese,SOLID
+637919,1029150,0.5,,"1/2 juice from a lemon (about 2 T), plus additional lemon wedges for garnish",Produce,SOLID
+637919,4053,2.0,tablespoons,2 tablespoons olive oil,"Oil, Vinegar, Salad Dressing",LIQUID
+637919,2027,4.0,servings,of dried oregano,Produce,SOLID
+637919,1002030,1.0,pinch,1 pinch pepper,Spices and Seasonings,SOLID
+637919,11821,0.5,,"1/2 red bell pepper, cut into thin strips",Produce,SOLID
+637919,1032009,1.0,pinch,1 pinch a couple of crushed red pepper flakes,Spices and Seasonings,SOLID
+637919,2047,1.0,pinch,1 pinch salt,Spices and Seasonings,SOLID
+637919,1005114,2.0,cups,"2 cups cooked, shredded chicken",Meat,SOLID
+637919,19335,0.5,teaspoon,1/2 teaspoon sugar,Baking,SOLID
+637923,1026076,1.0,,"1 bouillon cube, crushed",Canned and Jarred,SOLID
+637923,5062,6.0,,6 chicken breast tenders,Meat,SOLID
+637923,20081,1.0,cup,cup flour,Baking,SOLID
+637923,11215,4.0,cloves,"4 cloves garlic, minced",Produce,SOLID
+637923,1082047,4.0,servings,Kosher salt,Spices and Seasonings,SOLID
+637923,4053,2.0,tablespoons,2 tablespoons olive oil,"Oil, Vinegar, Salad Dressing",LIQUID
+637923,14412,2.0,cups,2 cups pasta water,Beverages,LIQUID
+637923,11304,1.5,cups,1 1/2 cups frozen peas,Produce,SOLID
+637923,11120420,2.5,cups,2 1/2 cups penne pasta,Pasta and Rice,SOLID
+637923,2034,2.0,tablespoons,2 tablespoons poultry seasoning,Spices and Seasonings,SOLID
+637923,2036,3.0,tablespoons,"3 tablespoons rosemary, minced",Spices and Seasonings,SOLID
+637924,2048,2.0,tbsp,•2 tbsp apple cider vinegar (or vinegar + 1 tsp sugar),"Oil, Vinegar, Salad Dressing",LIQUID
+637924,1022020,0.5,tsp,•1/2 tsp garlic powder,Spices and Seasonings,SOLID
+637924,4053,1.0,tbsp,•1 tbsp olive oil (extra-virgin if available),"Oil, Vinegar, Salad Dressing",LIQUID
+637924,9206,1.0,tbsp,•1 tbsp orange juice (or apple juice),Beverages,LIQUID
+637924,2009,1.0,tsp,•1 tsp paprika (or chili powder),Spices and Seasonings,SOLID
+637924,9266,8.0,ounces,"•1 cup cubed fresh pineapple (about 8 ounces), divided",Produce,SOLID
+637924,11821,0.33333334,,"•1/3 red bell pepper, thinly sliced",Produce,SOLID
+637924,10011282,0.25,,"•1/4 red onion, thinly sliced",Produce,SOLID
+637924,2047,0.5,tsp,•1/2 tsp salt,Spices and Seasonings,SOLID
+637924,11977,0.5,,"•1/2 Serrano pepper, seeded (or habanero)",Produce,SOLID
+637924,1045062,0.75,pound,"3/4 pound skinless, boneless chicken breast halves, cut into cubes",Meat,SOLID
+637924,10021052,5.0,ounce,"•1 (5-ounce) package fresh spring mix of spinach, baby lettuce, and radicchio",Produce,SOLID
+638035,10010151,6.0,slices,6 slices deli ham,Meat,SOLID
+638035,1123,2.0,,2 eggs,"Milk, Eggs, Other Dairy",SOLID
+638035,20081,0.25,cup,1/4 cup flour,Baking,SOLID
+638035,1012049,2.0,teaspoons,2 teaspoons fresh thyme leaves,Produce,SOLID
+638035,1002030,6.0,servings,kosher salt and freshly ground black pepper,Spices and Seasonings,SOLID
+638035,4053,1.0,teaspoon,1 teaspoon olive oil,"Oil, Vinegar, Salad Dressing",LIQUID
+638035,10018079,1.0,cup,1 cup panko bread crumbs,Baking,SOLID
+638035,1055062,6.0,,"6 boneless, skinless chicken breasts",Meat,SOLID
+638035,1040,12.0,slices,12 slices Gruyere or Swiss cheese,Cheese,SOLID
+638035,14412,2.0,tsps,2 tsps water,Beverages,LIQUID
+638038,1001,2.0,tablespoons,2 tablespoons butter,"Milk, Eggs, Other Dairy",SOLID
+638038,5062,4.0,,4 Chicken Breasts,Meat,SOLID
+638038,6194,0.5,cup,1/2 cup Chicken Broth,Canned and Jarred,LIQUID
+638038,4582,2.0,tablespoons,2 tablespoons Cooking Oil,"Oil, Vinegar, Salad Dressing",LIQUID
+638038,20081,1.0,tablespoon,1 tablespoon Flour,Baking,SOLID
+638038,10511297,1.0,tablespoon,"1 tablespoon Fresh Parsley, Chopped",Produce,SOLID
+638038,11215,2.0,cloves,"2 cloves Garlic, Minced",Produce,SOLID
+638038,1023,0.25,pound,"1/4 pound Gruyere Cheese, Sliced",Cheese,SOLID
+638038,1049,0.25,cup,1/4 cup Half& Half,"Milk, Eggs, Other Dairy",SOLID
+638038,10151,4.0,slices,4 slices ham,Meat,SOLID
+638038,11260,5.0,ounces,"5 ounces Mushrooms, Chopped",Produce,SOLID
+638038,11282,1.0,medium,"1 medium onion, diced",Produce,SOLID
+638038,10018079,0.75,cup,3/4 cup Panko Bread Crumbs,Baking,SOLID
+638038,2047,0.25,teaspoon,1/4 teaspoon Salt,Spices and Seasonings,SOLID
+638038,2041,0.5,teaspoon,1/2 teaspoon Tarragon,Spices and Seasonings,SOLID
+638038,14106,0.25,cup,1/4 cup White Wine,Alcoholic Beverages,LIQUID
+638086,2031,1.0,dash,1 dash Cayenne Pepper,Spices and Seasonings,SOLID
+638086,5062,1.0,pound,1 pound Boneless Chicken Breasts,Meat,SOLID
+638086,8020,1.5,cup,"1 1/2 cup Cornflakes,crushed",Cereal,SOLID
+638086,1124,1.0,,1 whole Egg White,"Milk, Eggs, Other Dairy",SOLID
+638086,1022027,0.25,teaspoons,1/4 teaspoons Italian Seasoning,Spices and Seasonings,SOLID
+638086,2028,0.25,teaspoons,1/4 teaspoons Paprika,Spices and Seasonings,SOLID
+638086,1033,2.0,teaspoons,2 teaspoons Parmesan Cheese,Cheese,SOLID
+638086,14412,1.0,Tablespoon,1 Tablespoon Water,Beverages,LIQUID
+638174,11043,1.0,cup,"1 cup bean sprouts, drained",Ethnic Foods,SOLID
+638174,11116,1.0,cup,"1 cup bok choy, chopped",Produce,SOLID
+638174,11124,0.5,cup,"1/2 cup carrot, julienned",Produce,SOLID
+638174,11420421,2.0,cups,2 cups cooked cooked spaghetti,Pasta and Rice,SOLID
+638174,11215,1.0,clove,"1 clove garlic, minced",Produce,SOLID
+638174,11216,2.0,teaspoons,"2 teaspoons ginger, minced",Produce,SOLID
+638174,6970,0.5,cup,1/2 cup low-sodium chicken broth,Canned and Jarred,LIQUID
+638174,16424,1.0,tablespoon,1 tablespoon low-sodium soy sauce,Condiments,LIQUID
+638174,11260,0.5,cup,"1/2 cup mushrooms, sliced",Produce,SOLID
+638174,4042,2.0,teaspoons,2 teaspoons peanut oil,"Oil, Vinegar, Salad Dressing",LIQUID
+638174,11291,4.0,,"4 scallions, juliened",Produce,SOLID
+638174,1055062,5.0,ounces,"5 ounces boneless, skinless chicken breast, cut into ½-inch strips",Meat,SOLID
+638236,11011,1.0,pound,1 pound asparagus - trimmed and cut into 1-inch pieces,Produce,SOLID
+638236,10320420,12.0,ounces,12 ounces Cavatappi pasta,Pasta and Rice,SOLID
+638236,5062,3.0,,"3 boneless, skinless chicken-breasts, cut into bite-sized pieces",Meat,SOLID
+638236,1032009,0.25,teaspoon,1/4 teaspoon crushed red pepper,Spices and Seasonings,SOLID
+638236,2044,1.0,cup,"1 cup chopped, fresh basil",Produce,SOLID
+638236,11215,6.0,cloves,"6 cloves garlic, roughly chopped",Produce,SOLID
+638236,10111529,1.0,pint,"1 pint grape tomatoes, halved",Produce,SOLID
+638236,11291,2.0,,2 green onions,Produce,SOLID
+638236,1053,0.5,cup,1/2 cup heavy cream,"Milk, Eggs, Other Dairy",LIQUID
+638236,9152,1.0,teaspoon,1 teaspoon lemon juice,Produce,LIQUID
+638236,9156,1.0,,Zest of 1 lemon,Produce,SOLID
+638236,4053,3.0,tablespoons,"3 tablespoons olive oil, plus more for cooking","Oil, Vinegar, Salad Dressing",LIQUID
+638236,1033,0.5,cup,"1/2 cup Parmesan cheese, freshly grated",Cheese,SOLID
+638236,10211821,8.0,servings,Pepper,Produce,SOLID
+638236,2047,8.0,servings,Salt,Spices and Seasonings,SOLID
+638236,11951,1.0,medium,"1 medium yellow pepper, thinly sliced",Produce,SOLID
+638248,20081,0.5,cup,1/2 cup All Purpose Flour,Baking,SOLID
+638248,10020420,0.33333334,pound,1/3 pound Angel Hair Pasta,Pasta and Rice,SOLID
+638248,5062,1.0,,1 boneless Chicken Breast,Meat,SOLID
+638248,2054,2.0,Tablespoons,2 Tablespoons Capers,Canned and Jarred,SOLID
+638248,6194,1.0,cup,1 cup Chicken Broth,Canned and Jarred,LIQUID
+638248,2044,2.0,tablespoons,"2 tablespoons Fresh Basil, chiffonade",Produce,SOLID
+638248,10211215,2.0,,"2 Garlic Cloves, finely diced",Produce,SOLID
+638248,1102047,2.0,servings,Kosher Salt and Black Pepper,Spices and Seasonings,SOLID
+638248,9156,1.0,teaspoon,"1 teaspoon Lemon Zest, freshly grated",Produce,SOLID
+638248,9150,2.0,,2 lemons,Produce,SOLID
+638248,4053,3.0,tablespoons,3 tablespoons Olive Oil,"Oil, Vinegar, Salad Dressing",LIQUID
+638248,1032009,0.25,teaspoon,1/4 teaspoon Red Chili Flakes,Spices and Seasonings,SOLID
+638248,10211529,0.5,cup,"1/2 cup Roma Tomatoes, diced",Produce,SOLID
+638248,1145,1.0,Tablespoon,1 Tablespoon Unsalted Butter,"Milk, Eggs, Other Dairy",SOLID
+638257,11124,0.5,cup,½ cup diced carrot,Produce,SOLID
+638257,5062,300.0,grams,300 grams chicken breast,Meat,SOLID
+638257,6172,5.0,cups,5 cups chicken stock,Canned and Jarred,LIQUID
+638257,11216,0.25,,¼ julienne young ginger,Produce,SOLID
+638257,2032,0.5,tsp,½ tsp ground white pepper,Spices and Seasonings,SOLID
+638257,11297,0.33333334,cup,1/3 cup chopped parsley,Produce,SOLID
+638257,20444,1.0,cup,1 cup rice,Pasta and Rice,SOLID
+638257,2047,0.5,tsp,½ tsp salt,Spices and Seasonings,SOLID
+638257,11677,3.0,,"3 shallots, thinly sliced",Produce,SOLID
+638257,11291,0.33333334,cup,1/3 cup diced spring onion,Produce,SOLID
+638257,4669,0.5,tsp,½ tsp vegetable oil,"Oil, Vinegar, Salad Dressing",LIQUID
+638272,11220420,1.0,lb,•1 lb rigatoni (or other short cut pasta),Pasta and Rice,SOLID
+638272,4053,3.0,tbsp,•3 tbsp olive oil,"Oil, Vinegar, Salad Dressing",LIQUID
+638272,5062,1.5,lb,"•1 1/2 lb. boneless chicken breasts (or thighs), chopped into small bite-sized pieces",Meat,SOLID
+638272,11282,1.0,medium,"•1 medium onion, chopped",Produce,SOLID
+638272,11124,1.0,,"•1 carrot, peeled and grated",Produce,SOLID
+638272,11266,5.0,pieces,"•4, 5 pieces Baby Bella mushrooms, sliced",Produce,SOLID
+638272,2004,1.0,leaf,"•1, 2 bay leaf",Spices and Seasonings,SOLID
+638272,2027,1.0,tsp,•1 tsp dried oregano,Produce,SOLID
+638272,10211215,2.0,,"•2 garlic cloves, finely chopped",Produce,SOLID
+638272,1002030,0.5,tsp,•1/2 tsp black pepper,Spices and Seasonings,SOLID
+638272,14057,0.25,cup,•1/4 cup Marsala,Alcoholic Beverages,LIQUID
+638272,14106,0.5,cup,•1/2 cup white wine,Alcoholic Beverages,LIQUID
+638272,10011549,28.0,oz,•1 28 oz. jar spaghetti sauce,Pasta and Rice,SOLID
+638272,11529,26.0,oz,•1 26 oz. diced tomatoes,Produce,SOLID
+638272,1033,0.5,cup,"•1/2 cup fresh Parmesan cheese, grated (mandatory!)",Cheese,SOLID
+638272,2044,1.0,handful,"•A handful of fresh basil leaves, torn",Produce,SOLID
+638289,11457,2.0,cups,2 cups loosely packed baby spinach,Produce,SOLID
+638289,5062,4.0,,4 thin sliced chicken breasts,Meat,SOLID
+638289,6194,2.0,cups,2 cups chicken broth,Canned and Jarred,LIQUID
+638289,20041,1.0,cup,1 cup cooked brown rice,Pasta and Rice,SOLID
+638289,93698,6.0,tsp,6 tsp pesto,Pasta and Rice,SOLID
+638396,9037,6.0,servings,"avocado, sliced into bite sized slices",Produce,SOLID
+638396,10211821,1.0,,"1 bell pepper, roughly chopped",Produce,SOLID
+638396,1009,6.0,servings,"cheddar cheese, grated",Cheese,SOLID
+638396,6970,46.5,oz,46.5 oz low sodium chicken broth ( 1 32 oz can and 1 14.5 oz can),Canned and Jarred,LIQUID
+638396,2009,2.0,TBSP,2 TBSP chili powder,Spices and Seasonings,SOLID
+638396,11165,0.5,cup,1/2 cup cilantro,Spices and Seasonings,SOLID
+638396,18363,6.0,,6 corn tortillas,Pasta and Rice,SOLID
+638396,18363,6.0,2-inch,"6 corn tortillas, sliced into 1/2 inch pieces",Pasta and Rice,SOLID
+638396,98849,14.5,oz,14.5 oz can fire roasted diced tomatoes,Canned and Jarred,SOLID
+638396,11913,1.0,cup,"1 cup frozen corn, thawed",Frozen,SOLID
+638396,11215,4.0,cloves,"4 cloves garlic, roughly chopped",Produce,SOLID
+638396,31015,4.5,oz,4.5 oz can green chilies,Produce,SOLID
+638396,11979,1.0,,"1 jalapeno, sliced into 1/2 inch pieces",Canned and Jarred,SOLID
+638396,9160,2.0,,"2 limes, juiced",Produce,LIQUID
+638396,4053,1.0,TBSP,1 TBSP Olive Oil,"Oil, Vinegar, Salad Dressing",LIQUID
+638396,4053,2.0,TBSP,2 TBSP Olive Oil,"Oil, Vinegar, Salad Dressing",LIQUID
+638396,2028,1.0,TBSP,1 TBSP paprika,Spices and Seasonings,SOLID
+638396,10011282,0.5,,1/2 red onion,Produce,SOLID
+638396,99246,2.0,cups,"2 cups rotisserie chicken, shredded",Meat,SOLID
+638396,11529,4.0,,4 tomatoes,Produce,SOLID
+638396,10511282,1.0,,"1 yellow onion, roughly chopped",Produce,SOLID
+638431,5062,2.0,,"2 chicken breasts, halved (you should end up with 4 thin pieces)",Meat,SOLID
+638431,10018079,0.5,cup,1/2-3/4 cup panko crumbs,Baking,SOLID
+638431,1002030,2.0,servings,"salt, pepper to taste",Spices and Seasonings,SOLID
+638431,1001,2.0,tablespoons,"2 tablespoons butter, room temperature","Milk, Eggs, Other Dairy",SOLID
+638431,11215,2.0,cloves,"2-3 cloves garlic, minced",Produce,SOLID
+638431,2027,0.5,teaspoon,1/2 teaspoon dried oregano,Produce,SOLID
+638431,1002028,0.5,teaspoon,1/2 teaspoon sweet paprika (I used Hungarian paprika),Spices and Seasonings,SOLID
+638431,4053,2.0,tablespoons,2 tablespoons olive oil,"Oil, Vinegar, Salad Dressing",LIQUID
+638431,11282,0.5,,"1/2 onion, chopped",Produce,SOLID
+638431,10311529,12.0,oz,12 oz cherry tomatoes,Produce,SOLID
+638431,1053,3.0,tablespoons,3-4 tablespoons heavy cream,"Milk, Eggs, Other Dairy",LIQUID
+638431,10511297,2.0,servings,"fresh parsley, chopped to garnish",Produce,SOLID
+638642,16063,4.0,servings,Pea-mond Dressing,Pasta and Rice,SOLID
+638642,1022053,0.25,cup,1/4 cup rice wine vinegar,Ethnic Foods,LIQUID
+638642,10116098,1.0,tablespoon,1 tablespoon smooth peanut butter,"Nut butters, Jams, and Honey",SOLID
+638642,12195,1.0,tablespoon,1 tablespoon smooth almond butter,"Nut butters, Jams, and Honey",SOLID
+638642,10211216,1.0,tablespoon,1 tablespoon chopped fresh ginger,Produce,SOLID
+638642,98839,2.0,teaspoons,2 teaspoons adobo chipotle pepper juice,Ethnic Foods,SOLID
+638642,98839,1.0,teaspoon,1 teaspoon adobo chipotle pepper puree,Ethnic Foods,SOLID
+638642,16124,1.0,tablespoon,1 tablespoon soy sauce,Ethnic Foods,LIQUID
+638642,19296,2.0,tablespoons,2 tablespoons honey,"Nut butters, Jams, and Honey",LIQUID
+638642,4058,2.0,teaspoons,2 teaspoons toasted sesame oil,Ethnic Foods,LIQUID
+638642,1014582,0.5,cup,1/2 cup canola oil,"Oil, Vinegar, Salad Dressing",LIQUID
+638642,1102047,4.0,servings,Salt and freshly ground pepper,Spices and Seasonings,SOLID
+638642,21052,4.0,servings,Salad,Produce,SOLID
+638642,11119,0.5,head,"1/2 head Napa cabbage, shredded",Produce,SOLID
+638642,10111251,0.5,head,"1/2 head romaine lettuce, shredded",Produce,SOLID
+638642,11124,2.0,,"2 carrots, shredded",Produce,SOLID
+638642,11300,0.25,pound,"1/4 pound snow peas, julienned",Produce,SOLID
+638642,11165,0.25,cup,1/4 cup coarsely chopped fresh cilantro leaves,Spices and Seasonings,SOLID
+638642,11291,0.25,cup,1/4 cup thinly sliced green onion,Produce,SOLID
+638642,99246,2.0,cups,2 cups shredded rotisserie chicken,Meat,SOLID
+638642,16092,0.5,cup,1/2 cup chopped roasted peanuts,Nuts,SOLID
+638642,2064,0.25,cup,1/4 cup chopped fresh mint leaves,Produce,SOLID
+638642,1014053,4.0,servings,"Chili oil, optional","Oil, Vinegar, Salad Dressing",LIQUID
+638642,9159,1.0,halves,"lime halves, for garnish",Produce,SOLID
+641908,5062,3.0,,3 chicken breasts cut into bite size cubes,Meat,SOLID
+641908,4517,4.0,tablespoons,4 tablespoons of vegetable oil or grape seed oil,"Oil, Vinegar, Salad Dressing",LIQUID
+641908,11282,1.0,large,1 large onion chopped,Produce,SOLID
+641908,11215,2.0,cloves,2 cloves of garlic finely chopped,Produce,SOLID
+641908,93663,1.0,teaspoon,1 teaspoon garam masala (spice mixture),Ethnic Foods,SOLID
+641908,1002014,1.0,teaspoon,1 teaspoon cumin,Spices and Seasonings,SOLID
+641908,11165,1.0,teaspoon,1 teaspoon coriander,Spices and Seasonings,SOLID
+641908,2043,0.25,teaspoon,1/4 teaspoon turmeric,Spices and Seasonings,SOLID
+641908,2006,0.125,teaspoon,1/8 teaspoon cardamon,Spices and Seasonings,SOLID
+641908,2010,0.25,teaspoon,1/4 teaspoon cinnamon,Spices and Seasonings,SOLID
+641908,10211216,2.0,teaspoons,"2 teaspoons fresh ginger, finely chopped",Produce,SOLID
+641908,2031,0.5,teaspoon,1/2 teaspoon cayenne,Spices and Seasonings,SOLID
+641908,2028,1.0,tablespoon,1 tablespoon paprika,Spices and Seasonings,SOLID
+641908,11887,1.0,teaspoon,1 teaspoon tomato paste,Pasta and Rice,SOLID
+641908,11529,1.0,,1 tomato chopped,Produce,SOLID
+641908,14412,0.5,cup,1/2 cup water,Beverages,LIQUID
+641908,1001116,0.5,cup,1 small container plain yogurt (about ½ cup),"Milk, Eggs, Other Dairy",LIQUID
+641908,11165,4.0,servings,fresh coriander for garnish,Spices and Seasonings,SOLID
+641908,2047,4.0,servings,Salt to taste,Spices and Seasonings,SOLID
+644826,2048,5.0,ml,1 tsp. (5ml) of organic apple cider vinegar,"Oil, Vinegar, Salad Dressing",LIQUID
+644826,1002030,1.0,teaspoon,1 teaspoon crushed black pepper,Spices and Seasonings,SOLID
+644826,10012023,1.5,tablespoons,1 1/2 tablespoons black sesame seeds,Spices and Seasonings,SOLID
+644826,11124,3.0,,3 carrots,Produce,SOLID
+644826,1034053,0.25,C,1/4 C extra virgin olive oil + 7-8 Tbsp for frying,"Oil, Vinegar, Salad Dressing",LIQUID
+644826,11109,0.5,,1/2 green cabbage,Produce,SOLID
+644826,1082047,0.5,teaspoon,1/2 teaspoon kosher salt,Spices and Seasonings,SOLID
+644826,9218,6.0,,6-8 fresh satsuma mandarins,Canned and Jarred,SOLID
+644826,11112,0.5,,1/2 red cabbage,Produce,SOLID
+644826,5064,3.0,,"3 chicken breasts (bone in, preferably organic) roasted and shredded",Meat,SOLID
+644826,10111251,2.0,bunches,2 bunches romaine lettuce hearts,Produce,SOLID
+644826,11291,6.0,,6 scallions,Produce,SOLID
+644826,4058,3.0,tablespoons,3 tablespoons sesame oil,Ethnic Foods,LIQUID
+644826,93640,1.0,,juice of 1 mandarin (cut crosswise then tablespoon into jar over a strainer),Canned and Jarred,SOLID
+644826,12023,3.0,tablespoons,3 tablespoons white sesame seeds,Spices and Seasonings,SOLID
+644826,99005,1.5,tablespoons,1 1/2 tablespoons xylitol (I use Epic Dental brand),Health Foods,SOLID
+646651,11090,1.0,medium head,"1 medium head of broccoli, cut into florets",Produce,SOLID
+646651,1002044,4.0,servings,1 x pack Maggi So Juicy Mixed Herbs,Produce,SOLID
+646651,4053,60.0,mL,1/4 cup olive oil (60 mL),"Oil, Vinegar, Salad Dressing",LIQUID
+646651,11353,1.0,large,"1 large Russet potato, peeled and diced",Produce,SOLID
+646651,1002030,4.0,servings,Freshly ground black pepper and salt,Spices and Seasonings,SOLID
+646651,1055062,1.5,pounds,"1 1/2 pounds of boneless, skinless chicken breasts",Meat,SOLID
+646651,11507,3.0,large,"3 large sweet potatoes, peeled and diced",Produce,SOLID
+646651,1145,2.0,tablespoons,2 tablespoons Chilled unsalted butter,"Milk, Eggs, Other Dairy",SOLID
+660405,6194,6.0,cups,6 cups Chicken Broth or Water,Canned and Jarred,LIQUID
+660405,98839,3.0,tablespoons,3 tablespoons Chipotle chiles,Ethnic Foods,SOLID
+660405,16014,1.0,pound,1 pound Dried Black Beans,Canned and Jarred,SOLID
+660405,1012014,2.0,tablespoons,2 tablespoons Ground Cumin,Spices and Seasonings,SOLID
+660405,11233,1.0,bunch,1 bunch kale,Produce,SOLID
+660405,4053,2.0,tablespoons,2 tablespoons olive oil,"Oil, Vinegar, Salad Dressing",LIQUID
+660405,11282,1.0,,1 Onion – Chopped,Produce,SOLID
+660405,1102047,6.0,servings,Salt & Pepper,Spices and Seasonings,SOLID
+660405,11507,3.0,lbs,3 lbs sweet potatoes,Produce,SOLID
+661340,10112061,1.0,tbsp,1 tbsp. sliced almonds,Baking,SOLID
+661340,2069,0.25,cup,1/4 cup – balsamic vinegar,"Oil, Vinegar, Salad Dressing",LIQUID
+661340,5114,2.0,oz,2 oz of chicken – cooked,Meat,SOLID
+661340,1032046,1.25,tsp,1 1/4 tsp. dijon mustard,Condiments,LIQUID
+661340,1019,0.5,oz,1/2 oz. feta cheese,Cheese,SOLID
+661340,1012049,2.0,tsp,2 tsp. fresh thyme,Produce,SOLID
+661340,1002030,0.25,tsp,1/4 tsp. ground pepper,Spices and Seasonings,SOLID
+661340,11677,0.5,,1/2 shallot – chopped,Produce,SOLID
+661340,10011457,2.0,cups,2 cups fresh spinach leaves,Produce,SOLID
+661340,9316,0.6666667,cup,2/3 cup strawberries - chopped,Produce,SOLID
+661340,9316,4.0,,4 strawberries - sliced,Produce,SOLID
+661340,14412,0.25,cup,1/4 cup water,Beverages,LIQUID
+664090,11124,1.0,,"1 carrot, grated",Produce,SOLID
+664090,11206,1.0,,1 cucumber,Produce,SOLID
+664090,11215,3.0,small pieces,3 small pieces garlic,Produce,SOLID
+664090,11941,2.0,large,"2 large pickled cucumbers / gherkins, sliced",Canned and Jarred,SOLID
+664090,11979,2.0,large,2 – 2 large Jalapeno peppers,Canned and Jarred,SOLID
+664090,9152,1.0,,Juice of 1 lemon,Produce,LIQUID
+664090,10211205,1.0,small,1 small lebanese cucumber (or 1/3 of a large one),Produce,SOLID
+664090,9152,4.0,servings,Lemon juice,Produce,LIQUID
+664090,11252,1.0,large head,I large head green gem lettuce,Produce,SOLID
+664090,4053,1.0,cup,1 cup olive oil,"Oil, Vinegar, Salad Dressing",LIQUID
+664090,11297,1.0,Handful,Handful chopped parsley,Produce,SOLID
+664090,11112,0.25,,"1/4 red cabbage, thinly sliced",Produce,SOLID
+664090,10011282,1.0,small,1 small red onion,Produce,SOLID
+664090,5114,1.0,,1 whole roast chicken,Meat,SOLID
+664090,1102047,4.0,servings,Salt & pepper,Spices and Seasonings,SOLID
+664090,11529,2.0,,2 tomatoes,Produce,SOLID
+664090,1116,250.0,ml,250ml plain Turkish or Greek-style yoghurt,"Milk, Eggs, Other Dairy",SOLID
+665261,5006,1.0,,1 whole chicken -the one here is about 4.5lbs. (Free Range Chicken),Meat,SOLID
+665261,11294,1.0,,1 sweet onion (Vidalia or Walla Walla),Produce,SOLID
+665261,10211215,5.0,,5 garlic cloves,Produce,SOLID
+665261,11090,3.0,heads,3 heads broccoli- washed and cut,Produce,SOLID
+665261,11124,5.0,large,5 large carrots- peeled and sliced,Produce,SOLID
+665261,9150,2.0,,2 lemons,Produce,SOLID
+665261,2049,6.0,sprigs,6 sprigs thyme,Produce,SOLID
+665261,4053,0.25,c,1/4 c. olive oil,"Oil, Vinegar, Salad Dressing",LIQUID
+665261,2048,0.5,c,1/2 c. apple cider vinegar,"Oil, Vinegar, Salad Dressing",LIQUID
+665261,6172,2.0,c,2 c. veggie or chicken stock,Canned and Jarred,LIQUID
+665261,14412,1.0,c,1-2 c. water,Beverages,LIQUID
+665261,1002030,3.0,servings,ground pepper,Spices and Seasonings,SOLID
+665261,11352,3.0,servings,potatoes,Produce,SOLID
+665261,11282,3.0,servings,onion,Produce,SOLID
+665261,11215,3.0,servings,garlic,Produce,SOLID
+665261,1006615,3.0,servings,veggie stock,Canned and Jarred,LIQUID
+665261,1102047,3.0,servings,salt and pepper,Spices and Seasonings,SOLID
+715391,16018,15.0,oz,1 (15 oz.) can black beans,Canned and Jarred,SOLID
+715391,10011885,20.0,oz,2 (10 oz.) cans diced tomatoes with green chilis,Canned and Jarred,SOLID
+715391,10011693,15.0,oz,1 (15 oz.) can diced tomatoes,Canned and Jarred,SOLID
+715391,43112,15.0,oz,1 (15 oz.) can chili beans,Canned and Jarred,SOLID
+715391,11168,15.0,oz,1 (15 oz.) can whole kernal corn,Produce,SOLID
+715391,10011282,1.0,large,1 large red onion (finely chopped),Produce,SOLID
+715391,1055062,3.0,,"3 boneless skinless chicken breasts (cut into 1"" cubes)",Meat,SOLID
+715392,5062,2.0,pounds,2 pounds chicken breast,Meat,SOLID
+715392,11282,1.0,medium,1 medium onion (finely chopped),Produce,SOLID
+715392,2009,2.0,teaspoon,2 teaspoon chili powder,Spices and Seasonings,SOLID
+715392,11693,28.0,ounces,28 ounces crushed tomatoes,Canned and Jarred,SOLID
+715392,6194,24.0,ounces,24 ounces chicken broth,Canned and Jarred,LIQUID
+715392,11172,15.0,ounces,15 ounces kernel corn (drained),Produce,SOLID
+715392,31015,4.0,ounces,4 ounces green chilis (diced),Produce,SOLID
+715392,16015,15.0,ounces,15 ounces black beans (drained),Pasta and Rice,SOLID
+715392,11165,0.25,cup,1/4 cup cilantro (freshly chopped),Spices and Seasonings,SOLID
+715394,6599,20.0,oz,2 10oz cans verde enchilada sauce,Ethnic Foods,SOLID
+715394,1011026,2.0,cups,2 cups shredded cheese,Cheese,SOLID
+715394,1005114,1.0,lb,1 lb shredded chicken pre cooked,Meat,SOLID
+715394,10011693,10.0,oz,1 10oz can tomatoes with green chilis,Canned and Jarred,SOLID
+715394,16202,15.0,oz,1 15oz can refried beans,Canned and Jarred,SOLID
+715394,10218364,6.0,,6-8 flour tortillas torn into bite sized pieces,Pasta and Rice,SOLID
+715394,11291,8.0,servings,green onion tops optional,Produce,SOLID
+715415,9037,8.0,servings,"additional toppings: diced avocado, micro greens, chopped basil)",Produce,SOLID
+715415,11124,3.0,medium,"3 medium carrots, peeled and diced",Produce,SOLID
+715415,10111143,3.0,,"3 celery stalks, diced",Produce,SOLID
+715415,5064,2.0,cups,"2 cups fully-cooked chicken breast, shredded (may be omitted for a vegetarian version)",Meat,SOLID
+715415,10311297,0.5,cup,"½ cup flat leaf Italian parsley, chopped (plus extra for garnish)",Produce,SOLID
+715415,11215,6.0,cloves,"6 cloves of garlic, finely minced",Produce,SOLID
+715415,4053,2.0,tablespoons,2 tablespoons olive oil,"Oil, Vinegar, Salad Dressing",LIQUID
+715415,10011693,28.0,ounce,"28 ounce-can plum tomatoes, drained and rinsed, chopped",Canned and Jarred,SOLID
+715415,10016069,2.0,cups,"2 cups dried red lentils, rinsed",Canned and Jarred,SOLID
+715415,1102047,8.0,servings,"salt and black pepper, to taste",Spices and Seasonings,SOLID
+715415,11564,1.0,large,"1 large turnip, peeled and diced",Produce,SOLID
+715415,6615,8.0,cups,8 cups vegetable stock,Canned and Jarred,LIQUID
+715415,10511282,1.0,medium,"1 medium yellow onion, diced",Produce,SOLID
+715420,10112061,0.5,cup,½ cup roasted and salted sliced almonds,Baking,SOLID
+715420,6150,0.5,cup,½ cup barbecue sauce,Condiments,SOLID
+715420,11135,1.0,small head,"1 small head of cauliflower, cut into florets",Produce,SOLID
+715420,11165,2.0,tablespoons,2 tablespoons chopped cilantro,Spices and Seasonings,SOLID
+715420,11215,4.0,cloves,"4 cloves of garlic, finely minced",Produce,SOLID
+715420,1022020,1.0,teaspoon,1 teaspoon garlic powder,Spices and Seasonings,SOLID
+715420,4053,2.0,tablespoons,2 tablespoons olive oil,"Oil, Vinegar, Salad Dressing",LIQUID
+715420,9206,0.33333334,cup,1/3 cup orange juice,Beverages,LIQUID
+715420,1038,0.25,cup,¼ cup Pecorino Romano cheese,Cheese,SOLID
+715420,1102047,4.0,servings,sea salt and black pepper,Spices and Seasonings,SOLID
+715420,1055062,2.0,,"2 boneless and skinless chicken breasts, cut-in-half lengthwise to produce 4 equal pieces",Meat,SOLID
+715420,16124,2.0,tablespoons,2 tablespoons soy sauce,Ethnic Foods,LIQUID
+715420,11147,4.0,cups,"4 cups Swiss chard, stemmed and loosely chopped",Produce,SOLID
+715420,1145,2.0,tablespoons,2 tablespoons unsalted butter,"Milk, Eggs, Other Dairy",SOLID
+715420,10511282,1.0,small,"1 small yellow onion, diced",Produce,SOLID
+715421,9037,1.0,small,1 small Avocado (chopped),Produce,SOLID
+715421,1002030,0.5,tsp,½ tsp black pepper,Spices and Seasonings,SOLID
+715421,16018,15.0,oz,1 (15oz) can of black beans (I like the low sodium version),Canned and Jarred,SOLID
+715421,10011693,10.0,oz,1 (10oz) can of tomatoes with green chilis,Canned and Jarred,SOLID
+715421,2009,0.5,tsp,½ tsp chili powder,Spices and Seasonings,SOLID
+715421,20137,1.0,cup,1 cup cooked quinoa,Pasta and Rice,SOLID
+715421,1002014,0.5,tsp,½ tsp cumin,Spices and Seasonings,SOLID
+715421,6599,10.0,oz,1 (10oz) can of verde enchilada sauce,Ethnic Foods,SOLID
+715421,11165,2.0,Tbsp,fresh cilantro (2Tbsp and 2 tsp separated),Spices and Seasonings,SOLID
+715421,11291,4.0,servings,green onion tops (chopped),Produce,SOLID
+715421,10211529,1.0,,1 Roma tomato (chopped),Produce,SOLID
+715421,2047,4.0,servings,salt to taste,Spices and Seasonings,SOLID
+715421,1011026,2.0,cups,2 cups of shredded cheese (my favorite is the Kraft Mexican 4 cheese blend and one bag equals two cups!),Cheese,SOLID
+715421,1055062,1.0,,1 boneless skinless chicken breast (boiled and shredded),Meat,SOLID
+715421,10111168,15.0,oz,1 (15oz) can of sweet corn (you are only going to use half of the can),Canned and Jarred,SOLID
+715421,2032,0.5,tsp,½ tsp white pepper,Spices and Seasonings,SOLID
+716330,5062,0.25,pound,1/4 pound of Skinless Chicken Breast,Meat,SOLID
+716330,6080,1.0,,1 chicken stock cube,Canned and Jarred,SOLID
+716330,9176,2.0,medium,2 medium Mangos (Or canned mango slices),Produce,SOLID
+716330,1032009,1.0,tablespoon,1 tablespoon Dry pepper (Chili flakes),Spices and Seasonings,SOLID
+716330,1032027,1.5,Tablespoon,1.5 Tablespoon Suya seasoning mix,Spices and Seasonings,SOLID
+716330,4669,1.0,,1 cooking spoon of vegetable oil,"Oil, Vinegar, Salad Dressing",LIQUID
+716342,1032027,1.5,Tablespoons,1.5 Tablespoons of Suya Spice,Spices and Seasonings,SOLID
+716342,5006,1.0,pound,1 pound Chicken,Meat,SOLID
+716342,2009,1.0,teaspoon,1 teaspoon of chilli powder,Spices and Seasonings,SOLID
+716342,4582,1.0,,1 cooking spoon groundnut oil,"Oil, Vinegar, Salad Dressing",LIQUID
+716342,99186,1.0,serving,Seasoning cubes,Meat,SOLID
+716342,11282,1.0,serving,Onions and Tomatoes for Garnishing,Produce,SOLID
+716342,2047,1.0,serving,Salt to taste,Spices and Seasonings,SOLID
+716361,1032027,1.0,teaspoon,1 teaspoon of suya spice or Yaji (optional),Spices and Seasonings,SOLID
+716361,20040,0.5,cup,1/2 cup of quinoa and brown rice mix,Pasta and Rice,SOLID
+716361,1001,1.5,teaspoon,1.5 teaspoon of melted butter,"Milk, Eggs, Other Dairy",SOLID
+716361,11124,1.0,handful,A handful of chopped carrots,Produce,SOLID
+716361,10311529,4.0,,4 whole cherry tomatoes (optional),Produce,SOLID
+716361,5062,1.0,,1 chicken breast (Thinly sliced),Meat,SOLID
+716361,11215,2.0,cloves,2 cloves of garlic,Produce,SOLID
+716361,99186,1.0,serving,Seasoning cubes,Meat,SOLID
+716361,11333,1.0,handful,A handful of chopped green pepper,Produce,SOLID
+716361,10211529,1.0,medium,1 medium roma tomato,Produce,SOLID
+716361,10011819,1.0,,1 scotch bonnet pepper (ata rodo),Produce,SOLID
+716361,11291,1.0,,1 chopped spring onion,Produce,SOLID
+716361,4669,1.0,teaspoon,1 teaspoon of vegetable oil,"Oil, Vinegar, Salad Dressing",LIQUID
+716361,14412,1.0,cup,1 cup water,Beverages,LIQUID
+730914,2069,1.0,Tbsp,3 (Tbsp) balsamic vinegar,"Oil, Vinegar, Salad Dressing",LIQUID
+730914,5062,1.0,serving,organic chicken breast (because it's healthy!),Meat,SOLID
+730914,1041009,1.0,oz,mozzarella cheese,Cheese,SOLID
+730914,4053,1.0,Tbsp,3 (Tbsp) basil olive oil,"Oil, Vinegar, Salad Dressing",LIQUID
+730914,11529,1.0,serving,tomato,Produce,SOLID
+982368,9037,1.0,medium,1 medium/large avocado,Produce,SOLID
+982368,10211821,2.0,,2-4 bell peppers (halved),Produce,SOLID
+982368,5062,2.0,,"2 grilled chicken breasts, fully cooked and sliced",Meat,SOLID
+982368,2009,0.25,tsp,1/4 tsp chili powder,Spices and Seasonings,SOLID
+982368,11165,2.0,Tbsp,2 Tbsp cilantro,Spices and Seasonings,SOLID
+982368,1002014,0.25,tsp,1/4 tsp cumin,Spices and Seasonings,SOLID
+982368,11252,3.0,servings,shredded lettuce,Produce,SOLID
+982368,20035,1.0,cup,1 cup already cooked quinoa,Pasta and Rice,SOLID
+982368,6164,3.0,servings,salsa,Pasta and Rice,SOLID
+982368,1102047,3.0,servings,salt and pepper to taste,Spices and Seasonings,SOLID
+982368,1011026,1.0,cup,1 cup low fat shredded cheese,Cheese,SOLID
+982382,1055062,0.5,pound,½ pound boneless/skinless chicken breasts,Meat,SOLID
+982382,16018,10.0,oz,1 10 oz can of black beans,Canned and Jarred,SOLID
+982382,11177,10.0,oz,1 10 oz can of corn,Produce,SOLID
+982382,11980,4.0,oz,1 4oz can chopped green chilis,Canned and Jarred,SOLID
+982382,10011693,28.0,oz,1 28oz can diced tomatoes,Canned and Jarred,SOLID
+982382,2009,2.0,tsp,2 tsp chili powder,Spices and Seasonings,SOLID
+982382,2012,0.25,cup,¼ cup dried cilantro,Spices and Seasonings,SOLID
+982382,11333,1.0,medium,1 medium green bell pepper finely chopped,Produce,SOLID
+982382,11291,0.25,cup,¼ cup chopped green onion,Produce,SOLID
+982382,4053,1.0,tbsp,1 tbsp olive oil,"Oil, Vinegar, Salad Dressing",LIQUID
+982382,11282,1.0,,1 onion finely chopped,Produce,SOLID
+982382,14412,1.0,cup,1 cup water,Beverages,LIQUID
+991010,10211821,0.5,medium,½ medium bell pepper (chopped),Produce,SOLID
+991010,18079,0.5,cup,½ cup bread crumbs,Pasta and Rice,SOLID
+991010,10011282,0.5,cup,½ cup purple onion (chopped),Produce,SOLID
+991010,93733,1.0,packet,1 packet Ranch seasoning,"Oil, Vinegar, Salad Dressing",SOLID
+991010,1005114,1.0,lb,1 lb of lean shredded chicken,Meat,SOLID

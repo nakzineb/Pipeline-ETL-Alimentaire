@@ -1,0 +1,21 @@
+{
+  "code_barres": "5449000131805",
+  "nom": "Coca Cola Zero",
+  "nom_generique": "Boisson rafraîchissante aux extraits végétaux, avec édulcorants",
+  "marque": "Coca-Cola",
+  "brands_tags": "coca-cola",
+  "image": "https://images.openfoodfacts.org/images/products/544/900/013/1805/front_en.687.400.jpg",
+  "score_nutritionnel": "c",
+  "poids_unite": "330ml",
+  "emballage": "Metal,Recyclable Metals,Aluminium,Can,Drink can",
+  "categories": "en:beverages-and-beverages-preparations,en:beverages,en:carbonated-drinks,en:artificially-sweetened-beverages,en:sodas,en:diet-beverages,en:colas,en:diet-sodas,en:diet-cola-soft-drink",
+  "pays_origine": "",
+  "fabricant": "",
+  "pays_commercialisation": "en:austria,en:belgium,en:bulgaria,en:france,en:germany,en:italy,en:morocco,en:poland,en:romania,en:spain,en:switzerland,en:united-kingdom",
+  "distributeur": "Carrefour,Mercadona,Spar,Amazon,Billa",
+  "source": "https://world.openfoodfacts.org/product/5449000131805",
+  "protides": 0,
+  "glucides": 0,
+  "lipides": 0,
+  "calories": 0.3
+}
